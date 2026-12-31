@@ -740,6 +740,46 @@ footer .brand .logo{width:145px;height:52px}
   margin:0!important;
 }
 </style>
+
+<style id="ziva-category-footer-layout-fix">
+/* Fix footer row: generic .dept-tab span rules were forcing the footer into block layout. */
+.dept-tabs.dept-grid-four .dept-tab span.dept-footer{
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  box-sizing:border-box!important;
+  width:100%!important;
+  min-height:88px!important;
+  height:auto!important;
+  margin:0!important;
+  padding:14px 16px!important;
+  gap:12px!important;
+}
+.dept-tabs.dept-grid-four .dept-tab span.dept-footer>span{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  margin:0!important;
+}
+.dept-tabs.dept-grid-four .dept-tab span.dept-footer .dept-label{
+  display:block!important;
+  flex:1 1 auto!important;
+  text-align:center!important;
+  line-height:1.5!important;
+}
+.dept-tabs.dept-grid-four .dept-tab span.dept-footer .dept-label small{
+  display:block!important;
+  margin:3px 0 0!important;
+}
+@media(max-width:800px){
+ .dept-tabs.dept-grid-four .dept-tab span.dept-footer{
+   min-height:72px!important;
+   padding:9px 8px!important;
+   gap:5px!important;
+ }
+}
+</style>
 </head>
 <body>
 <header><div class="wrap">
