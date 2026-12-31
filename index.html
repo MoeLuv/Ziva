@@ -782,6 +782,56 @@ footer .brand .logo{width:145px;height:52px}
 </style>
 
 
+
+<style id="ziva-food-footer-match">
+/* Match only the food card's lower panel to the other category cards. */
+.dept-tabs.dept-grid-four .dept-tab.food-tab>span.dept-footer{
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  box-sizing:border-box!important;
+  width:100%!important;
+  min-height:88px!important;
+  height:auto!important;
+  margin:0!important;
+  padding:14px 16px!important;
+  gap:12px!important;
+  background:linear-gradient(135deg,#f8e5ce,#f4d9bc)!important;
+}
+.dept-tabs.dept-grid-four .dept-tab.food-tab>span.dept-footer>.dept-icon,
+.dept-tabs.dept-grid-four .dept-tab.food-tab>span.dept-footer>.dept-arrow{
+  display:grid!important;
+  place-items:center!important;
+  flex:0 0 42px!important;
+  width:42px!important;
+  height:42px!important;
+  margin:0!important;
+}
+.dept-tabs.dept-grid-four .dept-tab.food-tab>span.dept-footer>.dept-label{
+  display:block!important;
+  flex:1 1 auto!important;
+  min-width:0!important;
+  margin:0!important;
+  text-align:center!important;
+  line-height:1.45!important;
+}
+.dept-tabs.dept-grid-four .dept-tab.food-tab>span.dept-footer>.dept-label small{
+  display:block!important;
+  margin:3px 0 0!important;
+}
+@media(max-width:800px){
+ .dept-tabs.dept-grid-four .dept-tab.food-tab>span.dept-footer{
+   min-height:72px!important;
+   padding:9px 8px!important;
+   gap:5px!important;
+ }
+ .dept-tabs.dept-grid-four .dept-tab.food-tab>span.dept-footer>.dept-icon,
+ .dept-tabs.dept-grid-four .dept-tab.food-tab>span.dept-footer>.dept-arrow{
+   flex-basis:30px!important;width:30px!important;height:30px!important;
+ }
+}
+</style>
 </head>
 <body>
 <header><div class="wrap">
