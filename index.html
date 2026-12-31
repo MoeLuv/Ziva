@@ -931,6 +931,41 @@ footer .brand .logo{width:145px;height:52px}
   row-gap:6px!important;
 }
 </style>
+
+<style id="ziva-crowned-header-fix">
+/* Final override: keep the crowned brand mark intact on desktop and mobile */
+header .head .brand{
+  display:flex!important;
+  align-items:center!important;
+  gap:0!important;
+  min-width:0!important;
+  flex:0 0 auto!important;
+  line-height:0!important;
+}
+header .head .brand img.logo{
+  display:block!important;
+  width:150px!important;
+  height:94px!important;
+  max-width:none!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  padding:0!important;
+  margin:0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  flex:0 0 150px!important;
+}
+header .head .brand>div{display:none!important}
+@media(max-width:800px){
+  header .head .brand img.logo{
+    width:112px!important;
+    height:70px!important;
+    flex-basis:112px!important;
+  }
+}
+</style>
 </head>
 <body>
 <header><div class="wrap">
