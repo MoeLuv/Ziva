@@ -629,6 +629,19 @@ footer .brand .logo{width:145px;height:52px}
 .dept-tabs .dept-tab .beauty-thumb{aspect-ratio:3/2!important;height:auto!important;}
 .dept-tabs .dept-tab .beauty-thumb img{object-fit:contain!important;object-position:center!important;}
 </style>
+
+<style id="ziva-four-category-grid">
+.dept-tabs.dept-grid-four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0 32px}
+.dept-grid-four .dept-tab{min-width:0;min-height:0}
+.dept-grid-four .dept-tab .food-thumb,.dept-grid-four .dept-tab .beauty-thumb,.dept-grid-four .dept-tab .care-thumb,.dept-grid-four .dept-tab .accessories-thumb{display:block;width:100%;aspect-ratio:4/3;height:auto;overflow:hidden;margin:0;border-radius:0;background:#f2e9dd}
+.dept-grid-four .dept-tab .food-thumb img,.dept-grid-four .dept-tab .beauty-thumb img,.dept-grid-four .dept-tab .care-thumb img,.dept-grid-four .dept-tab .accessories-thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.dept-grid-four .dept-footer{min-height:76px;gap:8px;padding:10px 12px}
+.dept-grid-four .accessories-tab{background:#e8e4d8;color:#263c2c}
+.dept-grid-four .accessories-tab .dept-footer{background:linear-gradient(135deg,#e8e4d8,#d7dfd0)}
+.dept-grid-four .accessories-tab .dept-icon,.dept-grid-four .accessories-tab .dept-arrow{background:#35563e;color:#fff}
+.dept-grid-four .accessories-tab .dept-label small{color:#526b55}
+@media(max-width:800px){.dept-tabs.dept-grid-four{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.dept-grid-four .dept-tab{border-radius:17px}.dept-grid-four .dept-tab .food-thumb,.dept-grid-four .dept-tab .beauty-thumb,.dept-grid-four .dept-tab .care-thumb,.dept-grid-four .dept-tab .accessories-thumb{aspect-ratio:4/3}.dept-grid-four .dept-footer{min-height:66px;padding:8px 6px;gap:4px}.dept-grid-four .dept-icon{width:30px;height:30px;flex-basis:30px;font-size:17px}.dept-grid-four .dept-label{font-size:12px}.dept-grid-four .dept-label small{font-size:9px}.dept-grid-four .dept-arrow{width:24px;height:24px;flex-basis:24px;font-size:21px}}
+</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -702,10 +715,11 @@ footer .brand .logo{width:145px;height:52px}
  </section>
  <section class="section" id="categories">
  <div class="sectionhead"><div><h2>دسته‌بندی‌های زیوا</h2><p>بخش موردنظرت رو انتخاب کن</p></div></div>
- <div class="dept-tabs" aria-label="دسته‌بندی اصلی">
- <a class="dept-tab food-tab" href="food.html" target="_blank" rel="noopener noreferrer"><span class="food-thumb"><img src="IMG_4410.png" alt="محصولات مواد غذایی و تنقلات" loading="lazy"></span><span class="dept-footer"><span class="dept-icon">♧</span><span class="dept-label">مواد غذایی<small>Food &amp; Snacks</small></span><span class="dept-arrow">›</span></span></a>
- <a class="dept-tab beauty-tab" href="beauty.html" target="_blank" rel="noopener noreferrer"><span class="beauty-thumb"><img src="50B66BF9-5A1E-4270-83C5-6EB6FD936AAE.png?v=2" alt="محصولات آرایشی و زیبایی"></span><span class="dept-footer"><span class="dept-icon">✦</span><span class="dept-label">آرایشی<small>Beauty &amp; Care</small></span><span class="dept-arrow">›</span></span></a>
- <a class="dept-tab care-tab" href="care.html" target="_blank" rel="noopener noreferrer"><span class="care-thumb"><img src="https://yalladealnow.com/cdn/shop/articles/yalla-deal-blog-10-without.png?v=1750954322&width=1780" alt="محصولات بهداشتی و مراقبت شخصی" loading="lazy"></span><span class="dept-footer"><span class="dept-icon">♧</span><span class="dept-label">بهداشتی<small>Personal Care</small></span><span class="dept-arrow">›</span></span></a>
+ <div class="dept-tabs dept-grid-four" aria-label="دسته‌بندی اصلی">
+ <a class="dept-tab food-tab" href="food.html"><span class="food-thumb"><img src="IMG_4410.png" alt="مواد غذایی و تنقلات" loading="lazy"></span><span class="dept-footer"><span class="dept-icon">♧</span><span class="dept-label">مواد غذایی<small>Food &amp; Snacks</small></span><span class="dept-arrow">›</span></span></a>
+ <a class="dept-tab beauty-tab" href="beauty.html"><span class="beauty-thumb"><img src="50B66BF9-5A1E-4270-83C5-6EB6FD936AAE.png?v=2" alt="آرایشی و زیبایی" loading="lazy"></span><span class="dept-footer"><span class="dept-icon">✦</span><span class="dept-label">آرایشی و زیبایی<small>Beauty &amp; Cosmetics</small></span><span class="dept-arrow">›</span></span></a>
+ <a class="dept-tab care-tab" href="care.html"><span class="care-thumb"><img src="https://yalladealnow.com/cdn/shop/articles/yalla-deal-blog-10-without.png?v=1750954322&amp;width=1780" alt="بهداشتی و مراقبت شخصی" loading="lazy"></span><span class="dept-footer"><span class="dept-icon">♧</span><span class="dept-label">بهداشتی<small>Personal Care</small></span><span class="dept-arrow">›</span></span></a>
+ <a class="dept-tab accessories-tab" href="accessories.html"><span class="accessories-thumb"><img src="accessories-card.jpg?v=1" alt="اکسسوری، ساعت، عینک، کیف و زیورآلات" loading="lazy"></span><span class="dept-footer"><span class="dept-icon">◇</span><span class="dept-label">اکسسوری<small>Accessories</small></span><span class="dept-arrow">›</span></span></a>
  </div>
  
  <section class="section" id="products"><div class="sectionhead"><div><h2>محصولات منتخب</h2><p>چند انتخاب جذاب برای شروع</p></div><button class="more" onclick="filterCat('همه')">مشاهده همه ←</button></div>
