@@ -625,6 +625,12 @@ footer .brand .logo{width:145px;height:52px}
 </style>
 
 <style id="beauty-card-full-image-fix">
+/* Keep category-card contents pinned to the top; prevent blank background strip. */
+.dept-tabs.dept-grid-four .dept-tab{display:flex!important;flex-direction:column!important;justify-content:flex-start!important;align-items:stretch!important;padding:0!important;}
+.dept-tabs.dept-grid-four .dept-tab>span:first-child{margin:0!important;}
+.dept-tabs.dept-grid-four .dept-tab .beauty-thumb{width:100%!important;height:auto!important;aspect-ratio:4/3!important;flex:0 0 auto!important;}
+.dept-tabs.dept-grid-four .dept-tab .beauty-thumb img{width:100%!important;height:100%!important;display:block!important;object-fit:cover!important;}
+
 /* Show the complete landscape artwork in the beauty category card. */
 .dept-tabs .dept-tab .beauty-thumb{aspect-ratio:3/2!important;height:auto!important;}
 .dept-tabs .dept-tab .beauty-thumb img{object-fit:contain!important;object-position:center!important;}
