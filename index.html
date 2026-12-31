@@ -987,10 +987,21 @@ header .head .brand .logo-mark{width:178px!important;height:110px!important;flex
  header .head .brand .logo-mark{width:128px!important;height:82px!important;flex-basis:128px!important}
 }
 </style>
+
+<style id="ziva-wordmark-true-center">
+/* Crop empty SVG canvas so the visible letters align with the search field */
+header .head{align-items:center!important}
+header .head .brand{align-self:center!important;align-items:center!important;height:58px!important;display:flex!important}
+header .head .brand .logo-mark{display:block!important;width:190px!important;height:58px!important;flex:0 0 190px!important;object-fit:fill!important;margin:0!important;padding:0!important}
+@media(max-width:800px){
+ header .head .brand{height:46px!important}
+ header .head .brand .logo-mark{width:125px!important;height:46px!important;flex-basis:125px!important}
+}
+</style>
 </head>
 <body>
 <header><div class="wrap">
- <div class="head"><div class="brand"><svg class="logo-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-label="ZIVA"><rect width="1000" height="620" fill="none"/><text x="500" y="535" text-anchor="middle" font-family="Bodoni Moda, Bodoni MT, Didot, Times New Roman, serif" font-size="245" letter-spacing="17" fill="#fff">ZIVA</text></svg><div><b>زیوا</b><small>انتخاب‌های خوب برای زندگی روزمره</small></div></div>
+ <div class="head"><div class="brand"><svg class="logo-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 330 1000 230" role="img" aria-label="ZIVA"><rect width="1000" height="620" fill="none"/><text x="500" y="535" text-anchor="middle" font-family="Bodoni Moda, Bodoni MT, Didot, Times New Roman, serif" font-size="245" letter-spacing="17" fill="#fff">ZIVA</text></svg><div><b>زیوا</b><small>انتخاب‌های خوب برای زندگی روزمره</small></div></div>
  <div class="search"><input id="search" placeholder="دنبال چه محصولی می‌گردی؟"><span class="search-icon">⌕</span></div>
  <div class="actions"><button class="iconbtn account-btn" onclick="openAccount()"><span class="action-symbol">♙</span> حساب کاربری</button><button class="iconbtn cart-btn" onclick="openCart()"><span class="action-symbol">🛒</span> سبد خرید <span class="cart-count" id="count">۰</span></button></div></div>
  <nav class="nav" aria-label="منوی اصلی"><a class="active" href="#home" aria-current="page"><span>⌂</span> خانه</a><a href="#categories"><span>▦</span> دسته‌بندی‌ها</a><a href="#products"><span>◇</span> محصولات</a><a href="#benefits"><span>♡</span> چرا زیوا؟</a><a href="#footer"><span>☎</span> تماس با ما</a></nav>
