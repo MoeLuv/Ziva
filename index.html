@@ -495,6 +495,127 @@ header>.wrap{max-width:1280px}
  .iconbtn{padding:0 7px;font-size:9px}
  .nav a{padding:0 8px;font-size:9px}
 }</style>
+<style>
+/* ZIVA full homepage shell redesign — department interiors intentionally untouched */
+:root{--ziva-forest:#173324;--ziva-forest-2:#244a32;--ziva-gold:#d5b477;--ziva-cream:#f6f3e9;--ziva-mist:#edf2eb;--ziva-ink:#1d2d22}
+body{background:linear-gradient(180deg,#f7f8f3 0,#fff 520px);color:var(--ziva-ink)}
+.wrap{max-width:1260px}
+.top{background:#10291c;color:#e9d8ae;min-height:38px;font-weight:700;letter-spacing:.1px}
+.top-mark,.top-truck{color:#e0c38a}
+header{border-bottom:1px solid #d9e2d6}
+header>.wrap{max-width:1320px}
+.head{min-height:112px;padding:19px 0;gap:30px}
+.brand{min-width:210px}
+.brand .logo{width:158px;height:58px;object-fit:contain}
+.brand b{font-size:18px;color:#f2e5c7}
+.brand small{color:#c5d4c4;font-size:10px}
+.search{max-width:690px}
+.search input{height:60px;border-radius:18px;background:#f7f5ed;border:1px solid #d9c99e;color:#203b29;box-shadow:0 9px 24px #071b101c;font-size:14px}
+.search input:focus{border-color:#d5b477;box-shadow:0 0 0 4px #d5b47730}
+.search-icon{color:#31583b}
+.actions{gap:11px}
+.iconbtn{height:52px;border-radius:15px;padding:0 17px;font-weight:800}
+.cart-btn{background:linear-gradient(135deg,#e1c58c,#bd9659);color:#183322;border-color:#e6d2a7}
+.cart-btn .action-symbol{color:#183322}
+.nav{min-height:59px;padding-bottom:14px;gap:11px}
+.nav a{min-height:42px;padding:0 17px;border:1px solid #ffffff1c;border-radius:13px;color:#f0f0e6}
+.nav a span{color:#e0c38a}
+.nav a.active{background:#e4d0a4;color:#193522;border-color:#e4d0a4}
+.nav a.active span{color:#254b31}
+main.wrap{max-width:1260px}
+.promo-slider{margin:34px auto 48px;border-radius:30px;background:#193b29;box-shadow:0 24px 55px #10291c26;border:1px solid #d7c18f}
+.promo-slide{min-height:420px}
+.promo-skin{background:radial-gradient(circle at 76% 48%,#52765b 0,#284d35 38%,#173324 78%);color:#f8f3e7}
+.promo-food{background:radial-gradient(circle at 76% 48%,#6b8057 0,#36543a 40%,#193324 80%);color:#f8f3e7}
+.promo-hair{background:radial-gradient(circle at 76% 48%,#58745b 0,#294a35 42%,#152d20 80%);color:#f8f3e7}
+.promo-copy{padding:54px 7% 64px 8%}
+.promo-kicker,.promo-food .promo-kicker,.promo-hair .promo-kicker{color:#e1c58c}
+.promo-kicker i{box-shadow:0 0 0 6px #e1c58c24}
+.promo-copy h1{font-size:clamp(30px,3.4vw,48px);color:#fff8e9;line-height:1.5;max-width:560px}
+.promo-copy p,.promo-food .promo-copy p,.promo-hair .promo-copy p{color:#d4dfd1;max-width:510px}
+.promo-cta,.promo-food .promo-cta,.promo-hair .promo-cta{background:linear-gradient(135deg,#e2c58a,#bd9659);color:#193522;box-shadow:0 10px 22px #071b103d;border:1px solid #f0dcae}
+.promo-cta b{color:#193522}
+.promo-en,.promo-food .promo-en,.promo-hair .promo-en{color:#d6c18f}
+.promo-halo{background:#e7dfc655;box-shadow:0 0 0 25px #ffffff12,0 0 0 58px #ffffff0b}
+.promo-orbit,.hair-orbit{border-color:#e4d4a455}
+.promo-index,.promo-food .promo-index,.promo-hair .promo-index{color:#e5d2a5}
+.promo-arrow{background:#f7f2e6;color:#24452e;border:1px solid #e1c58c}
+.promo-dot{background:#f5ecd477}
+.promo-dot.active,.promo-food .promo-dot.active,.promo-hair .promo-dot.active{background:#d8b978}
+.promo-navigation-label{color:#f0e5c9}
+.section{margin:48px auto}
+.sectionhead{align-items:center;margin-bottom:22px;gap:15px}
+.sectionhead h2{font-size:24px;font-weight:900;color:#1b3826;letter-spacing:-.3px}
+.sectionhead p{font-size:12px;color:#788678;margin-top:7px}
+.more{color:#315f39;font-weight:800;border:1px solid #d8e2d5;border-radius:12px;padding:10px 15px;background:#f7faf5;transition:.2s}
+.more:hover{background:#173b27;color:#fff;border-color:#173b27}
+#products>.sectionhead{padding-bottom:17px;border-bottom:1px solid #e5eae1}
+.toolbar{gap:10px;margin:20px 0}
+.chip{border:1px solid #dce5d9;background:#fff;color:#526452;padding:10px 18px;border-radius:13px;font-weight:700}
+.chip.active{background:#244b32;border-color:#244b32;color:#fff;box-shadow:0 7px 16px #17332422}
+.products{gap:19px}
+.product{border:1px solid #e2e9df;border-radius:22px;box-shadow:0 8px 24px #1833210b}
+.product:hover{border-color:#c7d7c2;box-shadow:0 18px 32px #18332118}
+.pic{background:linear-gradient(145deg,#f3f5ee,#e9efe6)}
+.product:nth-child(4n+2) .pic,.product:nth-child(4n+3) .pic,.product:nth-child(4n+4) .pic{background:linear-gradient(145deg,#f4f5ee,#e9efe6)}
+.pinfo h3{color:#243b2b}
+.price b{color:#254d32}
+.add{background:linear-gradient(135deg,#315f39,#1d432b);color:#fff;border-radius:12px}
+.tag{background:#e7efdf;color:#315f39;font-weight:800}
+.favorite{color:#315f39}
+.benefits{background:linear-gradient(115deg,#173324,#284d35);border:1px solid #d4bd87;border-radius:25px;padding:29px 30px;gap:20px;box-shadow:0 18px 38px #17332420}
+.benefit{padding:10px 14px;border-left:1px solid #ffffff22}
+.benefit:last-child{border-left:0}
+.benefit>span{width:52px;height:52px;display:grid;place-items:center;border-radius:16px;background:#e1c58c;color:#173324;font-size:25px}
+.benefit b{font-size:13px;color:#fff4dc}
+.benefit small{font-size:10px;color:#c6d5c5;line-height:1.9}
+footer{background:radial-gradient(circle at 85% 0,#31583b 0,#193724 42%,#10291c 100%);border-top:4px solid #d4b477;margin-top:70px;padding:52px 0 24px}
+.footgrid{gap:55px}
+.footgrid h3{font-size:15px;color:#ead5a6;margin:0 0 13px}
+.footgrid p,.footgrid a{color:#c4d1c2;font-size:12px;line-height:2.2}
+.footgrid a:hover{color:#f2d99e}
+footer .brand b{color:#fff1d2}
+footer .brand .logo{width:145px;height:52px}
+.copy{border-top:1px solid #ffffff24;margin-top:32px;padding-top:20px;color:#c3cdbd;text-align:center;font-size:11px}
+.overlay .drawer{border-right:4px solid #d2b477}
+.primary{background:linear-gradient(135deg,#315f39,#193c28);box-shadow:0 8px 18px #17332422}
+.toast{background:#173b27;border:1px solid #d5b477;box-shadow:0 12px 30px #17332433}
+@media(max-width:800px){
+ .head{min-height:0;padding:14px 0 12px;gap:11px}
+ .brand{min-width:0}
+ .brand .logo{width:100px;height:40px}
+ .brand b{font-size:13px}
+ .brand small{font-size:8px}
+ .actions{gap:6px}
+ .iconbtn{height:40px;padding:0 9px;font-size:10px}
+ .search{order:3;flex-basis:100%}
+ .nav{min-height:47px;gap:5px;padding-bottom:10px}
+ .nav a{min-height:35px;padding:0 10px;font-size:10px}
+ .promo-slider{margin:18px auto 30px;border-radius:21px}
+ .promo-slide{min-height:485px;grid-template-rows:auto 210px}
+ .promo-copy{padding:28px 25px 0}
+ .promo-copy h1{font-size:27px;line-height:1.55}
+ .promo-copy p{font-size:12px}
+ .section{margin:34px auto}
+ .sectionhead h2{font-size:19px}
+ .more{font-size:10px;padding:8px 10px}
+ .products{gap:11px}
+ .benefits{padding:18px;border-radius:19px;gap:8px}
+ .benefit{border-left:0;border-bottom:1px solid #ffffff22;padding:10px 4px}
+ .benefit:last-child{border-bottom:0}
+ footer{margin-top:48px;padding:36px 0 20px}
+ .footgrid{gap:22px}
+}
+@media(max-width:390px){
+ .brand .logo{width:85px;height:36px}
+ .brand small{display:none}
+ .promo-copy{padding:25px 21px 0}
+ .promo-copy h1{font-size:24px}
+ .sectionhead h2{font-size:17px}
+ .benefit>span{width:43px;height:43px}
+}
+@media(prefers-reduced-motion:reduce){.product,.more,.iconbtn{transition:none}}
+</style>
 </head>
 <body>
 <header><div class="wrap">
