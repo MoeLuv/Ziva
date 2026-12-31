@@ -1029,6 +1029,48 @@ header .head .brand .logo-mark{display:block!important;width:190px!important;hei
 }
 </style>
 
+
+<style id="ziva-beauty-footer-overflow-final">
+/* Hard-clip the beauty card footer to the card's exact outer width. */
+.dept-tabs.dept-grid-four > a.dept-tab.beauty-tab{
+  display:flex!important;
+  flex-direction:column!important;
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:100%!important;
+  border-radius:19px!important;
+  overflow:hidden!important;
+  clip-path:inset(0 0 0 0 round 19px)!important;
+  contain:paint!important;
+  isolation:isolate!important;
+}
+.dept-tabs.dept-grid-four > a.dept-tab.beauty-tab > span.beauty-thumb{
+  width:100%!important;
+  max-width:100%!important;
+  margin:0!important;
+  border-radius:0!important;
+}
+.dept-tabs.dept-grid-four > a.dept-tab.beauty-tab > span.dept-footer{
+  display:flex!important;
+  position:static!important;
+  box-sizing:border-box!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:100%!important;
+  margin:0!important;
+  border:0!important;
+  border-radius:0 0 19px 19px!important;
+  transform:none!important;
+  box-shadow:none!important;
+  clip-path:inset(0 0 0 0 round 0 0 19px 19px)!important;
+}
+.dept-tabs.dept-grid-four > a.dept-tab.beauty-tab > span.dept-footer::before,
+.dept-tabs.dept-grid-four > a.dept-tab.beauty-tab > span.dept-footer::after{
+  display:none!important;
+  content:none!important;
+}
+</style>
+
 </head>
 <body>
 <header><div class="wrap">
