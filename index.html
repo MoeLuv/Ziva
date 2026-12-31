@@ -998,6 +998,37 @@ header .head .brand .logo-mark{display:block!important;width:190px!important;hei
  header .head .brand .logo-mark{width:125px!important;height:46px!important;flex-basis:125px!important}
 }
 </style>
+
+<style id="ziva-beauty-footer-edge-cleanup">
+/* Keep the pink beauty footer perfectly inside the card's rounded bottom edge. */
+.dept-tabs.dept-grid-four .dept-tab.beauty-tab{
+  position:relative!important;
+  box-sizing:border-box!important;
+  border-radius:27px!important;
+  overflow:hidden!important;
+  clip-path:inset(0 round 27px)!important;
+}
+.dept-tabs.dept-grid-four .dept-tab.beauty-tab>.dept-footer{
+  position:relative!important;
+  inset:auto!important;
+  transform:none!important;
+  width:100%!important;
+  max-width:100%!important;
+  margin:0!important;
+  border-radius:0 0 27px 27px!important;
+  box-sizing:border-box!important;
+}
+@media(max-width:800px){
+  .dept-tabs.dept-grid-four .dept-tab.beauty-tab{
+    border-radius:19px!important;
+    clip-path:inset(0 round 19px)!important;
+  }
+  .dept-tabs.dept-grid-four .dept-tab.beauty-tab>.dept-footer{
+    border-radius:0 0 19px 19px!important;
+  }
+}
+</style>
+
 </head>
 <body>
 <header><div class="wrap">
