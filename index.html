@@ -1142,6 +1142,28 @@ main,.promo-slider,.promo-slides,.promo-slide,.promo-navigation{
 .ziva-benefit strong{display:block;font-size:13px;line-height:1.7;color:#183b2a}
 .ziva-benefit small{display:block;font-size:11px;line-height:1.7;color:#817768}
 @media(max-width:700px){.ziva-benefits{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px;margin-bottom:22px;border-radius:16px}.ziva-benefit{justify-content:flex-start;padding:10px 7px;gap:8px}.ziva-benefit:nth-child(3){border-right:0}.ziva-benefit:nth-child(n+3){border-top:1px solid #ded5c6}.ziva-benefit-icon{width:36px;height:36px;flex-basis:36px;font-size:18px;border-radius:11px}.ziva-benefit strong{font-size:11px}.ziva-benefit small{font-size:9px}}
+
+/* Side-by-side shopping panels under the main hero */
+.ziva-home-panels{direction:rtl;display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 auto 28px;align-items:stretch}
+.ziva-home-panel{min-width:0;overflow:hidden;border-radius:23px;padding:19px;border:1px solid #e6e4d9;background:#fff;box-shadow:0 10px 28px rgba(39,54,39,.06)}
+.ziva-home-panel.deals{background:linear-gradient(145deg,#fff9ed,#f5ead8);border-color:#eadbc2}
+.ziva-home-panel.newest{background:linear-gradient(145deg,#f5f8f2,#eaf0e6);border-color:#dce7d8}
+.ziva-panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}
+.ziva-panel-head h2{font-size:18px;margin:0;color:#1c3828}
+.ziva-panel-head p{font-size:11px;color:#837969;margin:4px 0 0}
+.ziva-panel-pill{white-space:nowrap;font-size:10px;font-weight:800;padding:7px 10px;border-radius:30px;background:#ead8b8;color:#755331}
+.newest .ziva-panel-pill{background:#dce8d8;color:#416044}
+.ziva-panel-items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ziva-mini-product{min-width:0;background:rgba(255,255,255,.82);border:1px solid rgba(117,103,77,.12);border-radius:15px;padding:11px 9px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
+.ziva-mini-art{width:100%;height:76px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#f5eee2,#e9ddc9);color:#70553b;font-size:29px}
+.newest .ziva-mini-art{background:linear-gradient(145deg,#eef4eb,#dce8d7);color:#476747}
+.ziva-mini-product strong{font-size:11px;line-height:1.7;color:#344235;min-height:38px}
+.ziva-mini-product small{font-size:9px;color:#8a8377}
+.ziva-mini-price{font-size:11px;font-weight:800;color:#254a31}
+.ziva-mini-product button{border:0;border-radius:9px;padding:7px 9px;background:#1d4931;color:#fff;font:700 10px inherit;cursor:pointer;width:100%}
+.ziva-panel-foot{display:flex;justify-content:flex-end;margin-top:12px}
+.ziva-panel-foot a{font-size:11px;font-weight:800;color:#31553a}
+@media(max-width:760px){.ziva-home-panels{grid-template-columns:1fr;gap:13px;margin-bottom:20px}.ziva-home-panel{padding:14px;border-radius:18px}.ziva-panel-head h2{font-size:16px}.ziva-panel-items{gap:7px}.ziva-mini-art{height:65px}.ziva-mini-product{padding:8px 6px}.ziva-mini-product strong{font-size:10px}}
 </style>
 
 </head>
@@ -1213,6 +1235,26 @@ main,.promo-slider,.promo-slides,.promo-slide,.promo-navigation{
     <button class="promo-dot" type="button" onclick="promoGo(2)" aria-label="اسلاید سوم" aria-pressed="false"></button>
    </div>
    <span class="promo-navigation-label">پیشنهادهای ویژه زیوا</span>
+  </div>
+ </section>
+ <section class="ziva-home-panels" aria-label="پیشنهادها و تازه‌ترین محصولات زیوا">
+  <div class="ziva-home-panel deals">
+   <div class="ziva-panel-head"><div><h2>پیشنهادهای ویژه زیوا</h2><p>انتخاب‌های جذاب این روزها</p></div><span class="ziva-panel-pill">SPECIAL PICKS ✦</span></div>
+   <div class="ziva-panel-items">
+    <article class="ziva-mini-product"><div class="ziva-mini-art">🍫</div><strong>کرم فندق شکلاتی سارله</strong><small>۳۵۰ گرم</small><span class="ziva-mini-price">۲۸۵٬۰۰۰ تومان</span><button type="button" onclick="add(1)">افزودن به سبد</button></article>
+    <article class="ziva-mini-product"><div class="ziva-mini-art">🌰</div><strong>کره فندق فندق‌بیلیک</strong><small>۷۰٪ فندق</small><span class="ziva-mini-price">۴۲۰٬۰۰۰ تومان</span><button type="button" onclick="add(2)">افزودن به سبد</button></article>
+    <article class="ziva-mini-product"><div class="ziva-mini-art">🥜</div><strong>کره بادام‌زمینی</strong><small>۶۵٪ بادام‌زمینی</small><span class="ziva-mini-price">۳۱۵٬۰۰۰ تومان</span><button type="button" onclick="add(3)">افزودن به سبد</button></article>
+   </div>
+   <div class="ziva-panel-foot"><a href="food.html">مشاهده محصولات غذایی ←</a></div>
+  </div>
+  <div class="ziva-home-panel newest">
+   <div class="ziva-panel-head"><div><h2>تازه‌ترین محصولات</h2><p>تازه‌های مراقبت و زیبایی</p></div><span class="ziva-panel-pill">NEW ARRIVALS ✦</span></div>
+   <div class="ziva-panel-items">
+    <article class="ziva-mini-product"><div class="ziva-mini-art">🧴</div><strong>شامپو مراقبت روزانه</strong><small>مراقبت مو</small><span class="ziva-mini-price">۱۹۸٬۰۰۰ تومان</span><button type="button" onclick="add(4)">افزودن به سبد</button></article>
+    <article class="ziva-mini-product"><div class="ziva-mini-art">🫧</div><strong>ژل شست‌وشوی صورت</strong><small>مراقبت پوست</small><span class="ziva-mini-price">۲۷۵٬۰۰۰ تومان</span><button type="button" onclick="add(6)">افزودن به سبد</button></article>
+    <article class="ziva-mini-product"><div class="ziva-mini-art">🌸</div><strong>بالم لب</strong><small>مراقبت لب</small><span class="ziva-mini-price">۱۲۵٬۰۰۰ تومان</span><button type="button" onclick="add(7)">افزودن به سبد</button></article>
+   </div>
+   <div class="ziva-panel-foot"><a href="#products">مشاهده همه محصولات ←</a></div>
   </div>
  </section>
  <section class="ziva-benefits" aria-label="مزیت‌های خرید از زیوا">
