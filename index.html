@@ -780,6 +780,92 @@ footer .brand .logo{width:145px;height:52px}
  }
 }
 </style>
+
+<style id="ziva-unified-four-category-cards">
+/* One consistent layout for all four category cards. */
+.dept-tabs.dept-grid-four .dept-tab{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  justify-content:flex-start!important;
+  min-width:0!important;
+  min-height:0!important;
+  padding:0!important;
+  overflow:hidden!important;
+  border-radius:22px!important;
+}
+.dept-tabs.dept-grid-four .dept-tab>.food-thumb,
+.dept-tabs.dept-grid-four .dept-tab>.beauty-thumb,
+.dept-tabs.dept-grid-four .dept-tab>.care-thumb,
+.dept-tabs.dept-grid-four .dept-tab>.accessories-thumb{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  aspect-ratio:4/3!important;
+  flex:0 0 auto!important;
+  margin:0!important;
+  padding:0!important;
+  overflow:hidden!important;
+  border-radius:0!important;
+}
+.dept-tabs.dept-grid-four .dept-tab>.food-thumb img,
+.dept-tabs.dept-grid-four .dept-tab>.beauty-thumb img,
+.dept-tabs.dept-grid-four .dept-tab>.care-thumb img,
+.dept-tabs.dept-grid-four .dept-tab>.accessories-thumb img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  object-fit:cover!important;
+  object-position:center!important;
+  margin:0!important;
+}
+.dept-tabs.dept-grid-four .dept-tab>span.dept-footer{
+  display:flex!important;
+  flex-direction:row!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  width:100%!important;
+  min-height:82px!important;
+  height:auto!important;
+  box-sizing:border-box!important;
+  margin:0!important;
+  padding:12px 14px!important;
+  gap:10px!important;
+}
+.dept-tabs.dept-grid-four .dept-tab>span.dept-footer>.dept-icon,
+.dept-tabs.dept-grid-four .dept-tab>span.dept-footer>.dept-arrow{
+  display:grid!important;
+  place-items:center!important;
+  flex:0 0 42px!important;
+  width:42px!important;
+  height:42px!important;
+  margin:0!important;
+}
+.dept-tabs.dept-grid-four .dept-tab>span.dept-footer>.dept-label{
+  display:block!important;
+  flex:1 1 auto!important;
+  min-width:0!important;
+  margin:0!important;
+  text-align:center!important;
+  font-size:17px!important;
+  line-height:1.45!important;
+}
+.dept-tabs.dept-grid-four .dept-tab>span.dept-footer>.dept-label small{
+  display:block!important;
+  margin:3px 0 0!important;
+  font-size:11px!important;
+  line-height:1.3!important;
+}
+@media(max-width:800px){
+  .dept-tabs.dept-grid-four{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+  .dept-tabs.dept-grid-four .dept-tab{border-radius:17px!important}
+  .dept-tabs.dept-grid-four .dept-tab>span.dept-footer{min-height:68px!important;padding:8px 7px!important;gap:5px!important}
+  .dept-tabs.dept-grid-four .dept-tab>span.dept-footer>.dept-icon,
+  .dept-tabs.dept-grid-four .dept-tab>span.dept-footer>.dept-arrow{flex-basis:30px!important;width:30px!important;height:30px!important}
+  .dept-tabs.dept-grid-four .dept-tab>span.dept-footer>.dept-label{font-size:12px!important}
+  .dept-tabs.dept-grid-four .dept-tab>span.dept-footer>.dept-label small{font-size:9px!important}
+}
+</style>
 </head>
 <body>
 <header><div class="wrap">
