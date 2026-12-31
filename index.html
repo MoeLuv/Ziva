@@ -1133,6 +1133,15 @@ main,.promo-slider,.promo-slides,.promo-slide,.promo-navigation{
   position:relative;
   z-index:0!important;
 }
+
+/* ZIVA trust & shopping benefits strip */
+.ziva-benefits{direction:rtl;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0 auto 30px;padding:15px 12px;background:linear-gradient(110deg,#fbf8f1,#f4eee2);border:1px solid #e9e0d1;border-radius:20px;box-shadow:0 8px 24px rgba(48,63,48,.055)}
+.ziva-benefit{display:flex;align-items:center;justify-content:center;gap:11px;padding:9px 12px;min-width:0;color:#183b2a}
+.ziva-benefit+.ziva-benefit{border-right:1px solid #ded5c6}
+.ziva-benefit-icon{width:43px;height:43px;flex:0 0 43px;display:grid;place-items:center;border-radius:14px;background:#e7eee5;color:#214a34;font-size:22px}
+.ziva-benefit strong{display:block;font-size:13px;line-height:1.7;color:#183b2a}
+.ziva-benefit small{display:block;font-size:11px;line-height:1.7;color:#817768}
+@media(max-width:700px){.ziva-benefits{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px;margin-bottom:22px;border-radius:16px}.ziva-benefit{justify-content:flex-start;padding:10px 7px;gap:8px}.ziva-benefit:nth-child(3){border-right:0}.ziva-benefit:nth-child(n+3){border-top:1px solid #ded5c6}.ziva-benefit-icon{width:36px;height:36px;flex-basis:36px;font-size:18px;border-radius:11px}.ziva-benefit strong{font-size:11px}.ziva-benefit small{font-size:9px}}
 </style>
 
 </head>
@@ -1205,6 +1214,12 @@ main,.promo-slider,.promo-slides,.promo-slide,.promo-navigation{
    </div>
    <span class="promo-navigation-label">پیشنهادهای ویژه زیوا</span>
   </div>
+ </section>
+ <section class="ziva-benefits" aria-label="مزیت‌های خرید از زیوا">
+  <div class="ziva-benefit"><span class="ziva-benefit-icon" aria-hidden="true">🚚</span><span><strong>ارسال سریع</strong><small>به سراسر کشور</small></span></div>
+  <div class="ziva-benefit"><span class="ziva-benefit-icon" aria-hidden="true">✓</span><span><strong>ضمانت اصالت کالا</strong><small>محصولات اصل و معتبر</small></span></div>
+  <div class="ziva-benefit"><span class="ziva-benefit-icon" aria-hidden="true">☏</span><span><strong>پشتیبانی آنلاین</strong><small>همراه شما در خرید</small></span></div>
+  <div class="ziva-benefit"><span class="ziva-benefit-icon" aria-hidden="true">%</span><span><strong>تخفیف‌های ویژه</strong><small>پیشنهادهای جذاب زیوا</small></span></div>
  </section>
  <section class="section" id="categories">
  <div class="sectionhead"><div><h2>دسته‌بندی‌های زیوا</h2><p>بخش موردنظرت رو انتخاب کن</p></div></div>
