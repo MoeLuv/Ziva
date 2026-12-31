@@ -625,6 +625,16 @@ footer .brand .logo{width:145px;height:52px}
 </style>
 
 <style id="beauty-card-full-image-fix">
+/* Preserve the full wide artwork in all category cards; avoid cropping the left/right edges. */
+.dept-tabs.dept-grid-four .dept-tab .food-thumb,
+.dept-tabs.dept-grid-four .dept-tab .beauty-thumb,
+.dept-tabs.dept-grid-four .dept-tab .care-thumb,
+.dept-tabs.dept-grid-four .dept-tab .accessories-thumb{aspect-ratio:16/9!important;height:auto!important;width:100%!important;overflow:hidden!important;background:#f2e9dd!important;}
+.dept-tabs.dept-grid-four .dept-tab .food-thumb img,
+.dept-tabs.dept-grid-four .dept-tab .beauty-thumb img,
+.dept-tabs.dept-grid-four .dept-tab .care-thumb img,
+.dept-tabs.dept-grid-four .dept-tab .accessories-thumb img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center center!important;}
+
 /* Keep category-card contents pinned to the top; prevent blank background strip. */
 .dept-tabs.dept-grid-four .dept-tab{display:flex!important;flex-direction:column!important;justify-content:flex-start!important;align-items:stretch!important;padding:0!important;}
 .dept-tabs.dept-grid-four .dept-tab>span:first-child{margin:0!important;}
