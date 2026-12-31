@@ -1102,6 +1102,33 @@ header .head .brand .logo-mark{display:block!important;width:190px!important;hei
 }
 </style>
 
+
+<style id="ziva-header-content-overlap-fix">
+/* Keep the sticky header above all page content and fully opaque. */
+header{
+  position:sticky!important;
+  top:0!important;
+  z-index:99999!important;
+  isolation:isolate!important;
+  background:#173324!important;
+  background-image:linear-gradient(112deg,#14291d 0%,#203e2a 52%,#294b32 100%)!important;
+  opacity:1!important;
+}
+header::before{
+  position:relative!important;
+  z-index:2!important;
+}
+header>.wrap{
+  position:relative!important;
+  z-index:1!important;
+  background:transparent!important;
+}
+main,.promo-slider,.promo-slides,.promo-slide,.promo-navigation{
+  position:relative;
+  z-index:0!important;
+}
+</style>
+
 </head>
 <body>
 <header><div class="wrap">
