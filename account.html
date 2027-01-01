@@ -72,6 +72,22 @@ input:focus{border-color:#9caa8e;box-shadow:0 0 0 3px rgba(49,92,59,.08)}
 .view-title{color:#173e2b}
 .view-description{line-height:2}
 @media(max-width:700px){.main{padding:13px 12px 30px}.welcome{padding:20px 17px;border-radius:18px}.welcome h1{font-size:20px}.account-logo{width:72px}.topbar{padding:8px 10px}.sidebar{background:linear-gradient(165deg,#102f21,#19432e)}}
+
+/* Refined account page header */
+.topbar{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:13px 20px;background:linear-gradient(110deg,#fff 0%,#fbfaf5 100%);border:1px solid #e8e5da;border-radius:20px;box-shadow:0 7px 22px rgba(27,52,34,.045)}
+.topbar-heading{display:flex;align-items:center;gap:13px;min-width:0}
+.topbar-title-wrap{display:flex;flex-direction:column;gap:2px;min-width:0}
+.topbar-eyebrow{font-size:9px;letter-spacing:2px;font-weight:800;color:#a78a55;direction:ltr;text-align:right}
+.topbar-title{font-size:19px;font-weight:800;color:#173e2b;line-height:1.55}
+.topbar-caption{font-size:10px;color:#8a9286}
+.top-actions{gap:12px}
+.mini-user{gap:10px;padding:7px 12px 7px 15px;border-radius:14px;background:#fff;border-color:#e9e5d9}
+.mini-avatar{width:36px;height:36px;font-size:17px;background:#eaf0e7;color:#214d35}
+.mini-user-copy{display:flex;flex-direction:column;gap:1px}
+.mini-user-copy small{font-size:9px;color:#9a927f}
+.mini-user-copy .user-name{font-size:11px;font-weight:800;color:#23432e}
+.mini-user-chevron{font-size:15px;color:#9b8a69;margin-right:3px}
+@media(max-width:700px){.topbar{min-height:72px;padding:10px 12px;border-radius:15px}.topbar-heading{gap:9px}.topbar-title{font-size:16px}.topbar-eyebrow{font-size:8px}.topbar-caption{font-size:9px}.mini-user{padding:5px 8px}.mini-avatar{width:32px;height:32px}.mini-user-chevron{display:none}}
 </style>
 </head>
 <body>
@@ -95,7 +111,7 @@ input:focus{border-color:#9caa8e;box-shadow:0 0 0 3px rgba(49,92,59,.08)}
 <div class="side-bottom"><nav class="nav"><button class="logout" id="logout"><span class="ico">⇥</span> خروج از حساب</button></nav></div>
 </aside>
 <main class="main">
-<div class="topbar"><div class="crumb"><button class="circle-btn mobile-menu" id="menuBtn">☰</button> پنل کاربری / <span id="crumbName">نمای کلی</span></div><div class="top-actions"><button class="circle-btn" title="اعلان‌ها">♧</button><div class="mini-user"><div class="mini-avatar">♙</div><span class="user-name" id="topName">کاربر شوکو</span></div></div></div>
+<div class="topbar"><div class="topbar-heading"><button class="circle-btn mobile-menu" id="menuBtn" aria-label="باز کردن منو">☰</button><div class="topbar-title-wrap"><span class="topbar-eyebrow">ZIVA · CUSTOMER SPACE</span><div class="topbar-title" id="crumbName">نمای کلی</div><span class="topbar-caption">مدیریت حساب و تجربه خرید شما</span></div></div><div class="top-actions"><div class="mini-user"><div class="mini-avatar">♙</div><div class="mini-user-copy"><small>خوش آمدید</small><span class="user-name" id="topName">کاربر زیوا</span></div><span class="mini-user-chevron">⌄</span></div></div></div>
 <div id="overviewView">
 <div class="welcome"><div><h1 id="welcomeName">سلام، خوش اومدی 👋</h1><p>از اینجا می‌تونی حساب و خریدهای خودت رو مدیریت کنی.</p></div><span class="welcome-tag">✦ پنل اختصاصی مشتریان</span></div>
 <div class="stats">
