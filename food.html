@@ -14,4 +14,103 @@
 h2{font-size:20px;color:var(--choco);margin:28px 0 14px}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:20px 0 50px}.product{background:#fffdf9;border:1px solid #eadfd1;border-radius:19px;overflow:hidden;box-shadow:0 7px 22px #633d2b0b;transition:.2s}.product:hover{transform:translateY(-3px);box-shadow:0 12px 25px #633d2b14}
 .pic{height:155px;background:linear-gradient(145deg,#f8f1e7,#eee0cc);display:grid;place-items:center;font-size:56px}.info{padding:15px}.info b{font-size:13px;color:var(--choco)}.info p{font-size:11px;color:var(--muted);min-height:22px}.price{font-size:14px;font-weight:800;color:var(--caramel)}.note{font-size:11px;color:var(--muted);margin:0 0 30px}
 @media(max-width:700px){.subcats{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr);gap:10px}.hero{padding:23px}.hero h1{font-size:25px}.head{padding:13px 0}.pic{height:130px}}
-</style><style>.brand .logo{width:118px;height:42px;object-fit:contain;border-radius:0;background:transparent;box-shadow:none;display:block}</style></head><body><div class="top">ارسال رایگان برای سفارش‌های بالای ۱٬۵۰۰٬۰۰۰ تومان ✦ خریدی راحت، با خیال آسوده</div><div class="wrap"><header class="head"><a class="brand" href="index.html"><img class="logo" src="ziva-logo.svg" alt="ZIVA"> زیوا</a><a class="back" href="index.html">← بازگشت به صفحه اصلی</a></header><section class="hero"><small>ZIVA / FOOD</small><h1>🍫 طعم خوب زندگی</h1><p>از صبحانه تا تنقلات؛ همه‌چیز برای لحظه‌های خوشمزه. انتخاب‌های روزمره‌ات را با خیال راحت از زیوا پیدا کن.</p></section><div class="subcats"><div class="subcat"><span>🥐</span>صبحانه و کرم‌ها</div><div class="subcat"><span>🍫</span>شکلات و تنقلات</div><div class="subcat"><span>🥜</span>کره مغزیجات</div><div class="subcat"><span>🍪</span>بیسکویت و میان‌وعده</div></div><h2>محصولات این بخش</h2><div class="products"><article class="product"><div class="pic">🍫</div><div class="info"><b>کرم فندق شکلاتی سارله</b><p>۳۵۰ گرم • محصول ترکیه</p><div class="price">۲۸۵٬۰۰۰ تومان</div></div></article><article class="product"><div class="pic">🥜</div><div class="info"><b>کره فندق فندق‌بیلیک</b><p>۷۰٪ فندق</p><div class="price">۴۲۰٬۰۰۰ تومان</div></div></article><article class="product"><div class="pic">🥜</div><div class="info"><b>کره بادام‌زمینی</b><p>۶۵٪ بادام‌زمینی</p><div class="price">۳۱۵٬۰۰۰ تومان</div></div></article><article class="product"><div class="pic">🍪</div><div class="info"><b>بیسکویت و میان‌وعده</b><p>انتخاب‌های خوشمزه</p><div class="price">به‌زودی</div></div></article></div><p class="note">قیمت‌ها و محصولات این صفحه فعلاً نمونه نمایشی هستند و بعداً از پنل مدیریت قابل تنظیم خواهند بود.</p></div></body></html>
+
+/* ZIVA Food Market premium category experience */
+:root{--cream:#f6efe4;--beige:#e7d8c4;--caramel:#a66a43;--choco:#4d3427;--olive:#71805b;--ink:#30251e;--muted:#857568}
+body{background:#fffdfa;color:var(--ink)}
+.head{padding:20px 0 15px}
+.brand{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:0}
+.brand .logo{width:125px;height:43px;object-fit:contain}
+.brand-caption{font:700 8px Georgia,serif;letter-spacing:3px;color:#987b5e;margin-top:-3px}
+.head-actions{display:flex;align-items:center;gap:9px}
+.back,.food-cart{border:1px solid #e8dccb;border-radius:12px;padding:10px 14px;font-size:11px;font-weight:700}
+.back{background:#f5eee4;color:#4d3427}
+.food-cart{background:#4d3427;color:#fffaf3}
+.food-cart span{display:inline-grid;place-items:center;min-width:20px;height:20px;margin-right:5px;border-radius:7px;background:#fff2df;color:#4d3427}
+.hero{min-height:290px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:20px;padding:37px 42px;margin:17px 0 34px;border-radius:27px;background:linear-gradient(112deg,#f8f1e7 0%,#ead8bf 100%);border:1px solid #e5d1b6;box-shadow:0 15px 38px rgba(89,59,38,.08)}
+.hero-copy{position:relative;z-index:2}
+.hero small,.section-heading small{font-size:8px;letter-spacing:2px;font-weight:800;color:#a66a43}
+.hero h1{font-size:31px;line-height:1.65;color:#4d3427;margin:8px 0}
+.hero h1 em{font-style:normal;color:#98613e}
+.hero p{font-size:12px;line-height:2.2;color:#705947;max-width:510px;margin:0 0 18px}
+.hero-link{display:inline-flex;align-items:center;gap:12px;background:#4d3427;color:#fffaf3;border-radius:11px;padding:11px 16px;font-size:11px;font-weight:700}
+.hero-link span{font-size:16px}
+.hero-art{position:relative;min-height:205px;display:grid;place-items:center}
+.hero-orbit{position:absolute;width:205px;height:205px;border:1px solid rgba(113,128,91,.25);border-radius:50%;box-shadow:0 0 0 17px rgba(255,255,255,.2),0 0 0 35px rgba(113,128,91,.06)}
+.hero-seal{position:relative;z-index:2;width:128px;height:128px;border-radius:50%;display:grid;align-content:center;text-align:center;background:linear-gradient(145deg,#71805b,#46563a);border:5px solid rgba(255,255,255,.55);box-shadow:0 15px 28px rgba(70,86,58,.2);font:700 25px Georgia,serif;letter-spacing:3px;color:#fff8ed}
+.hero-seal small{font:700 9px Georgia,serif;letter-spacing:4px;color:#f0dfc8}
+.hero-food,.hero-nut,.hero-cookie{position:absolute;z-index:3;display:grid;place-items:center;width:53px;height:53px;border-radius:17px;background:#fffaf2;border:1px solid #e6d6c1;box-shadow:0 8px 18px rgba(89,59,38,.12);font-size:28px}
+.hero-food{top:3px;right:13%}.hero-nut{bottom:0;left:13%}.hero-cookie{right:4%;bottom:18%}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:0 0 15px}
+.section-heading h2{margin:4px 0 0;font-size:19px;color:#4d3427}
+.section-heading>span{font-size:10px;color:#857568}
+.subcats{grid-template-columns:repeat(5,minmax(0,1fr));gap:11px;margin:0 0 34px}
+.subcat{cursor:pointer;min-height:105px;background:#fff;border:1px solid #e9dfd1;border-radius:16px;padding:15px 9px;color:#4d3427;box-shadow:0 5px 16px rgba(99,61,43,.045)}
+.subcat span{font-size:24px;color:#71805b}
+.subcat.active{background:#f3eee4;border-color:#bca181;box-shadow:inset 0 0 0 1px #bca181}
+.food-products{scroll-margin-top:20px}
+.products-heading{margin-bottom:10px}
+.food-search{display:flex;align-items:center;gap:7px;width:min(270px,48%);padding:0 11px;border:1px solid #e8dfd3;border-radius:11px;background:#fff}
+.food-search span{font-size:21px;color:#8b735e}
+.food-search input{width:100%;border:0;outline:0;background:transparent;padding:10px 0;font:10px Vazirmatn,sans-serif;color:#30251e}
+.food-filter-line{display:flex;justify-content:space-between;font-size:9px;color:#8b7b6b;margin:10px 0}
+.products{grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin:0 0 35px}
+.product{position:relative;border-radius:18px;border-color:#e8dfd3;background:#fff;box-shadow:0 8px 23px rgba(99,61,43,.055)}
+.product:hover{border-color:#d6c3a9;transform:translateY(-4px)}
+.pic{height:170px;position:relative;background:linear-gradient(145deg,#f8f3eb,#eee2d1)}
+.product-emoji{font-size:58px;filter:drop-shadow(0 7px 7px rgba(75,52,39,.12))}
+.product-badge{position:absolute;top:11px;right:11px;padding:4px 8px;border-radius:7px;background:#71805b;color:white;font-size:8px}
+.info{padding:14px}
+.info b{display:block;min-height:38px;font-size:12px;color:#30251e}
+.info p{font-size:9px;color:#857568;min-height:18px;margin:6px 0 13px}
+.product-bottom{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.price{font-size:13px;color:#98613e;white-space:nowrap}
+.price small{font-size:8px;font-weight:500}
+.add-food{border:0;border-radius:9px;background:#4d3427;color:#fffaf3;padding:8px 10px;font:700 9px Vazirmatn,sans-serif;white-space:nowrap}
+.add-food:disabled{background:#e8e1d7;color:#86796c}
+.food-empty{padding:30px;text-align:center;border:1px dashed #d9cbb9;border-radius:15px;color:#857568;font-size:12px}
+.note{padding:12px 14px;border-right:3px solid #bca181;background:#f8f3eb;border-radius:8px;font-size:9px;line-height:2}
+@media(max-width:850px){.subcats{grid-template-columns:repeat(3,1fr)}.products{grid-template-columns:repeat(2,1fr)}.hero{padding:28px;grid-template-columns:1fr .7fr}}
+@media(max-width:600px){.wrap{padding:0 14px}.head{padding:13px 0}.brand .logo{width:100px;height:36px}.head-actions{gap:5px}.back,.food-cart{padding:9px;font-size:9px}.hero{grid-template-columns:1fr;padding:23px;margin:12px 0 25px;min-height:0}.hero h1{font-size:24px}.hero p{font-size:10px}.hero-art{min-height:145px}.hero-orbit{width:135px;height:135px}.hero-seal{width:92px;height:92px;font-size:19px}.hero-food,.hero-nut,.hero-cookie{width:41px;height:41px;font-size:22px}.subcats{grid-template-columns:repeat(2,1fr);gap:8px}.subcat{min-height:88px;font-size:10px}.section-heading h2{font-size:16px}.section-heading>span{font-size:8px}.products{gap:9px}.pic{height:130px}.product-emoji{font-size:47px}.info{padding:11px}.info b{font-size:10px;min-height:35px}.price{font-size:10px}.add-food{padding:7px;font-size:8px}.food-search{width:48%}}
+
+</style></head><body><div class="top">ارسال رایگان برای سفارش‌های بالای ۱٬۵۰۰٬۰۰۰ تومان ✦ خریدی راحت، با خیال آسوده</div><div class="wrap"><header class="head"><a class="brand" href="index.html"><img class="logo" src="ziva-logo.svg" alt="ZIVA"><span class="brand-caption">FOOD MARKET</span></a><div class="head-actions"><a class="back" href="index.html">← بازگشت به صفحه اصلی</a><a class="food-cart" href="#products">سبد خرید <span id="foodCartCount">۰</span></a></div></header><section class="hero"><div class="hero-copy"><small>ZIVA / FOOD COLLECTION</small><h1>طعم خوب زندگی،<br><em>از انتخاب‌های خوشمزه شروع می‌شه.</em></h1><p>از صبحانه‌های دلچسب تا شکلات و میان‌وعده؛ انتخاب‌های خوش‌طعم روزانه‌ات را در بخش مواد غذایی زیوا پیدا کن.</p><a class="hero-link" href="#products">مشاهده محصولات <span>←</span></a></div><div class="hero-art"><div class="hero-orbit"></div><div class="hero-seal">ZIVA<br><small>FOOD</small></div><span class="hero-food">🍫</span><span class="hero-nut">🥜</span><span class="hero-cookie">🍪</span></div></section><section class="food-categories"><div class="section-heading"><div><small>EXPLORE BY CATEGORY</small><h2>دسته‌بندی خوراکی‌ها</h2></div><span>انتخابت رو راحت‌تر کن</span></div><div class="subcats"><button class="subcat active" type="button" data-category="all"><span>✦</span>همه محصولات</button><button class="subcat" type="button" data-category="breakfast"><span>🥐</span>صبحانه و کرم‌ها</button><button class="subcat" type="button" data-category="snacks"><span>🍫</span>شکلات و تنقلات</button><button class="subcat" type="button" data-category="nutbutter"><span>🥜</span>کره مغزیجات</button><button class="subcat" type="button" data-category="biscuits"><span>🍪</span>بیسکویت و میان‌وعده</button></div></section><section class="food-products" id="products"><div class="section-heading products-heading"><div><small>HANDPICKED FOR YOU</small><h2>محصولات مواد غذایی</h2></div><label class="food-search"><span>⌕</span><input id="foodSearch" type="search" placeholder="جست‌وجوی محصول..."></label></div><div class="food-filter-line"><span id="foodResultCount">۴ محصول</span><span>انتخاب‌های خوشمزه زیوا</span></div><div class="products" id="foodProducts"><article class="product" data-category="breakfast snacks" data-name="کرم فندق شکلاتی سارله"><div class="pic"><span class="product-badge">محبوب</span><span class="product-emoji">🍫</span></div><div class="info"><b>کرم فندق شکلاتی سارله</b><p>۳۵۰ گرم • محصول ترکیه</p><div class="product-bottom"><div class="price">۲۸۵٬۰۰۰ <small>تومان</small></div><button class="add-food" type="button" data-product="کرم فندق شکلاتی سارله">افزودن <span>＋</span></button></div></div></article><article class="product" data-category="breakfast nutbutter" data-name="کره فندق فندق بیلیک"><div class="pic"><span class="product-emoji">🥜</span></div><div class="info"><b>کره فندق فندق‌بیلیک</b><p>۷۰٪ فندق</p><div class="product-bottom"><div class="price">۴۲۰٬۰۰۰ <small>تومان</small></div><button class="add-food" type="button" data-product="کره فندق فندق‌بیلیک">افزودن <span>＋</span></button></div></div></article><article class="product" data-category="breakfast nutbutter" data-name="کره بادام زمینی"><div class="pic"><span class="product-emoji">🥜</span></div><div class="info"><b>کره بادام‌زمینی</b><p>۶۵٪ بادام‌زمینی</p><div class="product-bottom"><div class="price">۳۱۵٬۰۰۰ <small>تومان</small></div><button class="add-food" type="button" data-product="کره بادام‌زمینی">افزودن <span>＋</span></button></div></div></article><article class="product" data-category="biscuits snacks" data-name="بیسکویت و میان وعده"><div class="pic"><span class="product-emoji">🍪</span></div><div class="info"><b>بیسکویت و میان‌وعده</b><p>انتخاب‌های خوشمزه</p><div class="product-bottom"><div class="price">به‌زودی</div><button class="add-food" type="button" disabled>به‌زودی</button></div></div></article></div><div class="food-empty hidden" id="foodEmpty">محصولی با این مشخصات پیدا نشد.</div></section><p class="note">محصولات و قیمت‌های نمایش‌داده‌شده فعلاً نمونه هستند و برای فروش واقعی باید به موجودی و قیمت‌های پنل مدیریت متصل شوند.</p></div>
+<script>
+(function(){
+const cards=[...document.querySelectorAll('#foodProducts .product')];
+const search=document.getElementById('foodSearch');
+const count=document.getElementById('foodResultCount');
+const empty=document.getElementById('foodEmpty');
+let category='all';
+function filter(){
+ const q=(search.value||'').trim().toLowerCase();
+ let visible=0;
+ cards.forEach(card=>{
+  const matchCategory=category==='all'||card.dataset.category.split(' ').includes(category);
+  const matchText=(card.dataset.name||'').toLowerCase().includes(q);
+  const show=matchCategory&&matchText;
+  card.classList.toggle('hidden',!show);
+  if(show)visible++;
+ });
+ count.textContent=visible+' محصول';
+ empty.classList.toggle('hidden',visible>0);
+}
+document.querySelectorAll('[data-category]').forEach(button=>button.addEventListener('click',()=>{
+ category=button.dataset.category;
+ document.querySelectorAll('[data-category]').forEach(item=>item.classList.toggle('active',item===button));
+ filter();
+}));
+search.addEventListener('input',filter);
+let cart=JSON.parse(localStorage.getItem('zivaFoodCart')||'[]');
+function updateCount(){document.getElementById('foodCartCount').textContent=String(cart.reduce((sum,item)=>sum+item.qty,0)).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);}
+document.querySelectorAll('.add-food[data-product]').forEach(button=>button.addEventListener('click',()=>{
+ const name=button.dataset.product;
+ const found=cart.find(item=>item.name===name);
+ if(found)found.qty++;else cart.push({name,qty:1});
+ localStorage.setItem('zivaFoodCart',JSON.stringify(cart));
+ updateCount();
+ const original=button.innerHTML;button.textContent='اضافه شد ✓';setTimeout(()=>button.innerHTML=original,1000);
+}));
+updateCount();filter();
+})();
+</script>
+</body></html>
