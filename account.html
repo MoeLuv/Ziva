@@ -202,6 +202,32 @@ body{background-image:none!important}
 .account-identity-panel .profile-details{margin-top:16px}
 @media(max-width:700px){.account-person-main{grid-template-columns:1fr;gap:13px}.account-user-actions{grid-template-columns:1fr 1fr}.account-info-row,.account-edit-action{min-height:62px}.account-edit-action{padding:8px}.account-edit-action small{font-size:7px}}
 
+
+/* Premium latest orders empty state */
+.latest-orders-panel{padding:23px;border:1px solid #e5e9e1;border-radius:21px;background:linear-gradient(145deg,#fff 0%,#fbfdfb 100%);box-shadow:0 10px 28px rgba(24,53,34,.045)}
+.latest-orders-heading{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:20px}
+.latest-orders-heading h2{margin:4px 0 3px;font-size:17px;color:#111}
+.latest-orders-heading p{margin:0;font-size:10px;color:#111}
+.orders-eyebrow{font-size:8px;letter-spacing:1.7px;font-weight:800;color:#315c3b}
+.orders-all-link{display:inline-flex;align-items:center;gap:8px;border:1px solid #dce7dc;border-radius:11px;background:#f5f9f4;padding:10px 12px;color:#111;font-size:10px;font-weight:700;white-space:nowrap}
+.orders-all-link:hover{background:#eaf2e9}
+.orders-all-link span{font-size:15px}
+.orders-empty-premium{min-height:235px;display:grid;grid-template-columns: minmax(150px,.8fr) minmax(0,1.5fr);align-items:center;gap:22px;padding:22px 24px;border:1px solid #e5ece4;border-radius:17px;background:linear-gradient(115deg,#f8fbf7,#fff 75%);overflow:hidden}
+.orders-empty-art{position:relative;min-height:170px;display:grid;place-items:center}
+.orders-art-ring{position:absolute;width:145px;height:145px;border:1px solid #d6e5d7;border-radius:50%;box-shadow:0 0 0 15px rgba(226,238,226,.45),0 0 0 30px rgba(226,238,226,.22)}
+.orders-box-icon{position:relative;width:82px;height:82px;display:grid;place-items:center;border:1px solid #c8d9c9;border-radius:25px;background:linear-gradient(145deg,#e9f2e9,#d8e8d9);color:#244b32;font-size:42px;box-shadow:0 12px 25px rgba(36,75,50,.12);transform:rotate(-7deg)}
+.orders-spark{position:absolute;color:#9bb99c;font-size:20px}
+.orders-spark-one{top:22px;right:24px}
+.orders-spark-two{bottom:22px;left:25px;font-size:15px}
+.orders-empty-copy{position:relative;z-index:1}
+.orders-empty-label{font-size:8px;letter-spacing:1.8px;font-weight:800;color:#739276}
+.orders-empty-copy h3{margin:7px 0 6px;font-size:16px;color:#111}
+.orders-empty-copy p{max-width:390px;margin:0;color:#111;font-size:10px;line-height:2.1}
+.orders-shop-btn{display:inline-flex;align-items:center;gap:12px;margin-top:16px;padding:11px 17px;border:0;border-radius:11px;background:linear-gradient(120deg,#153b29,#315c3b);color:#fff;font-size:11px;font-weight:700;box-shadow:0 7px 16px rgba(21,59,41,.15)}
+.orders-shop-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.orders-shop-btn span{font-size:15px}
+@media(max-width:700px){.latest-orders-panel{padding:16px;border-radius:18px}.latest-orders-heading{align-items:flex-start;flex-direction:column;margin-bottom:14px}.orders-empty-premium{grid-template-columns:1fr;gap:3px;padding:15px;min-height:0;text-align:center}.orders-empty-art{min-height:130px}.orders-art-ring{width:108px;height:108px}.orders-box-icon{width:66px;height:66px;border-radius:20px;font-size:34px}.orders-empty-copy p{margin-inline:auto}.orders-shop-btn{margin-top:13px}}
+
 </style>
 </head>
 <body>
@@ -235,7 +261,7 @@ body{background-image:none!important}
 <div class="stat ziva-stat token-stat token-coming-soon"><div class="token-coming-mark">Z</div><div class="token-coming-copy"><small>ZIVA TOKEN</small><b>به‌زودی</b><em>یک قابلیت تازه در راه است</em></div><span class="stat-mark">Z</span></div>
 </div>
 <div class="content-grid"><div>
-<section class="panel"><div class="panel-head"><h2>آخرین سفارش‌ها</h2><button class="subtle-link" data-go="orders">مشاهده همه ←</button></div><div class="empty-orders"><div class="empty-icon">📦</div><b>هنوز سفارشی ثبت نکردی</b><p>وقتی خریدی انجام بدی، وضعیت سفارشت اینجا نمایش داده می‌شه.</p><button class="btn" onclick="location.href='index.html#products'">شروع خرید</button></div></section>
+<section class="panel latest-orders-panel"><div class="latest-orders-heading"><div><span class="orders-eyebrow">YOUR SHOPPING ACTIVITY</span><h2>آخرین سفارش‌ها</h2><p>پیگیری خریدها و مشاهده وضعیت سفارش‌ها</p></div><button class="orders-all-link" data-go="orders">مشاهده همه سفارش‌ها <span>←</span></button></div><div class="orders-empty-premium"><div class="orders-empty-art"><div class="orders-art-ring"></div><div class="orders-box-icon">▣</div><span class="orders-spark orders-spark-one">✦</span><span class="orders-spark orders-spark-two">✧</span></div><div class="orders-empty-copy"><span class="orders-empty-label">ORDER HISTORY</span><h3>هنوز سفارشی ثبت نکردی</h3><p>اولین خریدت از زیوا رو انجام بده؛ جزئیات و وضعیت سفارش‌هات از اینجا قابل پیگیریه.</p><button class="orders-shop-btn" onclick="location.href='index.html#products'">شروع خرید <span>←</span></button></div></div></section>
 <section class="panel"><div class="panel-head"><h2>دسترسی سریع</h2></div><div class="shortcuts"><button class="shortcut" data-go="orders"><span>🛍️</span><div><b>پیگیری سفارش</b><small>وضعیت خریدها</small></div></button><button class="shortcut" data-go="favorites"><span>♡</span><div><b>علاقه‌مندی‌ها</b><small>لیست ذخیره‌شده</small></div></button><button class="shortcut" data-go="addresses"><span>📍</span><div><b>آدرس‌های من</b><small>مدیریت نشانی</small></div></button><button class="shortcut" data-go="profile"><span>👤</span><div><b>ویرایش حساب</b><small>اطلاعات شخصی</small></div></button></div></section>
 </div><div>
 
