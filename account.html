@@ -180,6 +180,28 @@ body{background-image:none!important}
 .ziva-stats .token-coming-soon .stat-mark{color:rgba(35,76,49,.07)}
 @media(max-width:700px){.ziva-stats .token-coming-soon{gap:5px}.ziva-stats .token-coming-copy b{font-size:17px}.ziva-stats .token-coming-copy em{font-size:7px}}
 
+
+/* User details and edit actions fill the account panel space */
+.account-identity-panel .panel-head h2{color:#111;font-size:17px}
+.account-person-main{display:grid;grid-template-columns:minmax(145px,.9fr) minmax(180px,1.1fr);align-items:center;gap:18px}
+.account-person-main .profile-line{min-width:0;align-items:center}
+.account-person-main .profile-line>div:last-child{min-width:0}
+.account-person-main .profile-line b{display:block;color:#111;overflow-wrap:anywhere}
+.account-person-main .status{display:inline-flex}
+.account-user-actions{display:grid;gap:9px;min-width:0}
+.account-info-row{display:flex;flex-direction:column;gap:4px;padding:11px 13px;border:1px solid #e1e9e0;border-radius:12px;background:#f8fbf7;min-width:0}
+.account-info-row span{font-size:9px;color:#111}
+.account-info-row b{font-size:12px;color:#111;direction:ltr;text-align:right;overflow-wrap:anywhere}
+.account-edit-action{width:100%;display:flex;align-items:center;gap:9px;padding:10px 12px;border:1px solid #dce7dc;border-radius:12px;background:#edf4ed;color:#111;text-align:right}
+.account-edit-action:hover{background:#e5efe5;border-color:#c5d8c6}
+.edit-action-icon{width:29px;height:29px;display:grid;place-items:center;border-radius:9px;background:#fff;border:1px solid #dce7dc;font-size:15px}
+.account-edit-action>span:nth-child(2){display:flex;flex:1;flex-direction:column;gap:2px}
+.account-edit-action b{font-size:10px;color:#111}
+.account-edit-action small{font-size:8px;color:#111}
+.edit-action-arrow{font-size:17px;color:#111}
+.account-identity-panel .profile-details{margin-top:16px}
+@media(max-width:700px){.account-person-main{grid-template-columns:1fr;gap:13px}.account-user-actions{grid-template-columns:1fr 1fr}.account-info-row,.account-edit-action{min-height:62px}.account-edit-action{padding:8px}.account-edit-action small{font-size:7px}}
+
 </style>
 </head>
 <body>
@@ -206,7 +228,7 @@ body{background-image:none!important}
 <div class="topbar"><div class="topbar-heading"><button class="circle-btn mobile-menu" id="menuBtn" aria-label="باز کردن منو">☰</button><div class="topbar-title-wrap"><span class="topbar-eyebrow">ZIVA · CUSTOMER SPACE</span><div class="topbar-title" id="crumbName">نمای کلی</div><span class="topbar-caption">مدیریت حساب و تجربه خرید شما</span></div></div><div class="top-actions"><div class="mini-user"><div class="mini-avatar">♙</div><div class="mini-user-copy"><small>خوش آمدید</small><span class="user-name" id="topName">کاربر زیوا</span></div><span class="mini-user-chevron">⌄</span></div></div></div>
 <div id="overviewView">
 <div class="welcome"><div><h1 id="welcomeName">سلام، خوش اومدی 👋</h1><p>از اینجا می‌تونی حساب و خریدهای خودت رو مدیریت کنی.</p></div><span class="welcome-tag">✦ پنل اختصاصی مشتریان</span></div>
-<section class="panel account-identity-panel"><div class="panel-head"><h2>اطلاعات حساب</h2><button class="subtle-link" data-go="profile">ویرایش</button></div><div class="account-identity-layout"><div class="account-person"><div class="profile-line"><div class="avatar">♙</div><div><b id="cardName"></b><small id="cardPhone"></small><span class="status">حساب فعال</span></div></div><div class="profile-details"><span>نوع حساب</span><b>مشتری زیوا</b></div></div><div class="ziva-coming-soon"><div class="coming-soon-mark">Z</div><span class="coming-soon-en">ZIVA · COMING SOON</span><strong>به‌زودی</strong><p>یک تجربه تازه از زیوا در راه است.</p><span class="coming-soon-line"></span></div></div></section>
+<section class="panel account-identity-panel"><div class="panel-head"><h2>اطلاعات کاربری</h2></div><div class="account-identity-layout"><div class="account-person"><div class="account-person-main"><div class="profile-line"><div class="avatar">♙</div><div><b id="cardName"></b><span class="status">حساب فعال</span></div></div><div class="account-user-actions"><div class="account-info-row"><span>شماره موبایل</span><b id="cardPhone"></b></div><button class="account-edit-action" data-go="profile"><span class="edit-action-icon">✎</span><span><b>ویرایش اطلاعات</b><small>مدیریت مشخصات کاربری</small></span><span class="edit-action-arrow">←</span></button></div></div><div class="profile-details"><span>نوع حساب</span><b>مشتری زیوا</b></div></div><div class="ziva-coming-soon"><div class="coming-soon-mark">Z</div><span class="coming-soon-en">ZIVA · COMING SOON</span><strong>به‌زودی</strong><p>یک تجربه تازه از زیوا در راه است.</p><span class="coming-soon-line"></span></div></div></section>
 <div class="stats ziva-stats">
 <div class="stat ziva-stat orders-stat"><div class="stat-icon"><span>▤</span></div><div class="stat-copy"><small>کل سفارش‌ها</small><b>۰</b><em>تعداد خریدهای شما</em></div><span class="stat-mark">01</span></div>
 <div class="stat ziva-stat favorites-stat"><div class="stat-icon"><span>♡</span></div><div class="stat-copy"><small>علاقه‌مندی‌ها</small><b>۰</b><em>محصولات ذخیره‌شده</em></div><span class="stat-mark">02</span></div>
