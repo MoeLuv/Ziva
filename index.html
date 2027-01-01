@@ -394,6 +394,16 @@ header .nav a:focus-visible{
  header .nav a span{width:21px;height:21px;font-size:13px}
 }
 
+
+/* Unified ZIVA forest-green global header — plain wordmark, no crown */
+.ziva-global-header{position:sticky;top:0;z-index:30;background:#063b25;box-shadow:0 5px 18px rgba(0,0,0,.12)}
+.ziva-header-main{max-width:1220px;margin:auto;min-height:76px;padding:10px 22px;display:grid;grid-template-columns:1fr minmax(180px,auto) 1fr;align-items:center;gap:25px}
+.ziva-wordmark{justify-self:center;color:#fff;text-decoration:none;font:600 43px/1 Georgia,'Times New Roman',serif;letter-spacing:3px}
+.ziva-global-search{height:42px;display:flex;align-items:center;gap:8px;padding:0 14px;background:#fffaf3;border-radius:25px;color:#14251b}.ziva-global-search input{width:100%;border:0;outline:0;background:transparent;color:#17251c;font:11px Vazirmatn,sans-serif}.ziva-global-search span{font-size:25px;line-height:1}
+.ziva-header-icons{display:flex;align-items:center;gap:17px;justify-self:start}.ziva-head-icon{position:relative;border:0;background:transparent;color:#fff;text-decoration:none;font-size:25px;line-height:1;padding:5px}.ziva-head-icon .cart-count{position:absolute;top:-3px;right:-5px;min-width:16px;height:16px;padding:0 3px;border-radius:9px;background:#e8d2b5;color:#063b25;font-size:9px;display:grid;place-items:center}
+.ziva-global-nav{min-height:52px;padding:7px max(22px,calc((100% - 1176px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fffaf3;color:#171717;font-size:11px;font-weight:700}.ziva-global-nav a{padding:9px 13px;border-radius:22px;text-decoration:none;white-space:nowrap;color:inherit}.ziva-global-nav a.active{background:#e8d2b5;color:#063b25}
+@media(max-width:700px){.ziva-header-main{min-height:62px;padding:8px 12px;grid-template-columns:auto 1fr auto;gap:8px}.ziva-wordmark{font-size:31px}.ziva-global-search{height:35px;padding:0 9px}.ziva-global-search input{font-size:9px}.ziva-header-icons{gap:5px}.ziva-head-icon{font-size:19px;padding:3px}.ziva-global-nav{justify-content:flex-start;overflow-x:auto;padding:6px 12px;gap:4px}.ziva-global-nav a{font-size:9px;padding:8px 10px}}
+
 </style><style>.brand .logo{width:118px;height:46px;object-fit:contain;border-radius:0;background:transparent;box-shadow:none;display:block}.brand b{letter-spacing:.2px}</style>
 <style>
 /* ZIVA — polished premium navigation */
@@ -1168,12 +1178,7 @@ main,.promo-slider,.promo-slides,.promo-slide,.promo-navigation{
 
 </head>
 <body>
-<header><div class="wrap">
- <div class="head"><div class="brand"><svg class="logo-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 330 1000 230" role="img" aria-label="ZIVA"><rect width="1000" height="620" fill="none"/><text x="500" y="535" text-anchor="middle" font-family="Bodoni Moda, Bodoni MT, Didot, Times New Roman, serif" font-size="245" letter-spacing="17" fill="#fff">ZIVA</text></svg><div><b>زیوا</b><small>انتخاب‌های خوب برای زندگی روزمره</small></div></div>
- <div class="search"><input id="search" placeholder="دنبال چه محصولی می‌گردی؟"><span class="search-icon">⌕</span></div>
- <div class="actions"><button class="iconbtn account-btn" onclick="openAccount()"><span class="action-symbol">♙</span> حساب کاربری</button><button class="iconbtn cart-btn" onclick="openCart()"><span class="action-symbol">🛒</span> سبد خرید <span class="cart-count" id="count">۰</span></button></div></div>
- <nav class="nav" aria-label="منوی اصلی"><a class="active" href="#home" aria-current="page"><span>⌂</span> خانه</a><a href="#categories"><span>▦</span> دسته‌بندی‌ها</a><a href="#products"><span>◇</span> محصولات</a><a href="#benefits"><span>♡</span> چرا زیوا؟</a><a href="#footer"><span>☎</span> تماس با ما</a></nav>
-</div></header>
+<header class="ziva-global-header"><div class="ziva-header-main"><div class="ziva-header-icons"><button class="ziva-head-icon" onclick="openAccount()" aria-label="حساب کاربری">♙</button><a class="ziva-head-icon" href="account.html#favorites" aria-label="علاقه‌مندی‌ها">♡</a><button class="ziva-head-icon" onclick="openCart()" aria-label="سبد خرید">🛒 <span class="cart-count" id="count">۰</span></button></div><a class="ziva-wordmark" href="#home">ZIVA</a><label class="ziva-global-search"><input id="search" placeholder="جست‌وجوی محصولات..." aria-label="جست‌وجوی محصولات"><span>⌕</span></label></div><nav class="ziva-global-nav" aria-label="منوی اصلی"><a class="active" href="#home">⌂ خانه</a><a href="food.html">مواد غذایی</a><a href="beauty.html">زیبایی و مراقبت</a><a href="care.html">شوینده و بهداشتی</a><a href="accessories.html">اکسسوری</a><a href="#footer">تماس با ما</a></nav></header>
 <main class="wrap" id="home">
  <section class="promo-slider" id="promoSlider" aria-label="پیشنهادهای تبلیغاتی زیوا">
   <div class="promo-slides">
