@@ -270,6 +270,15 @@ body{background-image:none!important}
 .feedback-result.show{display:block}
 @media(max-width:700px){.ziva-feedback-panel{padding:16px;border-radius:17px}.feedback-heading h2{font-size:15px}.feedback-mark{flex-basis:42px;width:42px;height:42px;font-size:25px}}
 
+
+/* Clickable five-star review rating */
+.ziva-star-rating{display:flex;align-items:center;gap:7px;direction:ltr;padding:5px 0 8px}
+.rating-star{width:37px;height:37px;padding:0;border:1px solid #dce7dc;border-radius:11px;background:#f5f8f3;color:#b8c2b7;font-size:25px;line-height:1;cursor:pointer;transition:transform .16s ease,background .16s ease,color .16s ease,border-color .16s ease}
+.rating-star:hover{transform:translateY(-2px);border-color:#c5a45f}
+.rating-star.selected{background:#fff8e8;border-color:#d8bd7d;color:#c49a3d}
+.rating-star:focus-visible{outline:2px solid #315c3b;outline-offset:2px}
+@media(max-width:700px){.ziva-star-rating{gap:6px}.rating-star{width:35px;height:35px;font-size:23px}}
+
 </style>
 </head>
 <body>
@@ -307,7 +316,7 @@ body{background-image:none!important}
 <section class="panel"><div class="panel-head"><h2>دسترسی سریع</h2></div><div class="shortcuts"><button class="shortcut" data-go="orders"><span>🛍️</span><div><b>پیگیری سفارش</b><small>وضعیت خریدها</small></div></button><button class="shortcut" data-go="favorites"><span>♡</span><div><b>علاقه‌مندی‌ها</b><small>لیست ذخیره‌شده</small></div></button><button class="shortcut" data-go="addresses"><span>📍</span><div><b>آدرس‌های من</b><small>مدیریت نشانی</small></div></button><button class="shortcut" data-go="profile"><span>👤</span><div><b>ویرایش حساب</b><small>اطلاعات شخصی</small></div></button></div></section>
 </div><div>
 
-<section class="ziva-feedback-panel"><div class="feedback-heading"><div><span class="feedback-eyebrow">WE VALUE YOUR VOICE</span><h2>صدای شما، زیوای بهتر</h2><p>نظرت رو درباره فروشگاه بگو یا مشکلی رو با ما در میون بذار.</p></div><div class="feedback-mark">Z</div></div><div class="feedback-tabs"><button type="button" class="feedback-tab active" data-feedback-tab="review">♡ ثبت نظر</button><button type="button" class="feedback-tab" data-feedback-tab="issue">⚑ گزارش مشکل</button></div><form class="feedback-form" id="reviewFeedbackForm"><label for="reviewRating">امتیاز شما به تجربه زیوا</label><select id="reviewRating" required><option value="">انتخاب امتیاز</option><option value="5">۵ ستاره · عالی</option><option value="4">۴ ستاره · خیلی خوب</option><option value="3">۳ ستاره · متوسط</option><option value="2">۲ ستاره · ضعیف</option><option value="1">۱ ستاره · نیازمند بهبود</option></select><label for="reviewMessage">نظر شما</label><textarea id="reviewMessage" rows="3" placeholder="از تجربه‌ات در سایت و فروشگاه برامون بنویس..." required></textarea><button class="feedback-submit" type="submit">ذخیره پیش‌نویس نظر <span>←</span></button></form><form class="feedback-form hidden" id="issueFeedbackForm"><label for="issueType">موضوع مشکل</label><select id="issueType" required><option value="">انتخاب موضوع</option><option>مشکل در سایت یا نمایش صفحات</option><option>مشکل در ثبت سفارش یا سبد خرید</option><option>مشکل در پرداخت</option><option>مشکل در محصول یا اطلاعات آن</option><option>پیشنهاد برای بهبود</option><option>سایر موارد</option></select><label for="issueMessage">توضیح مشکل یا پیشنهاد</label><textarea id="issueMessage" rows="3" placeholder="لطفاً توضیح بده چه مشکلی دیدی یا چه چیزی بهتر می‌تونه بشه..." required></textarea><button class="feedback-submit" type="submit">ذخیره پیش‌نویس گزارش <span>←</span></button></form><p class="feedback-note" id="feedbackNote">این فرم فعلاً نمایشی است؛ برای ارسال واقعی بازخوردها باید به سامانه دریافت پیام‌های زیوا متصل شود.</p><div class="feedback-result" id="feedbackResult" role="status"></div></section>
+<section class="ziva-feedback-panel"><div class="feedback-heading"><div><span class="feedback-eyebrow">WE VALUE YOUR VOICE</span><h2>صدای شما، زیوای بهتر</h2><p>نظرت رو درباره فروشگاه بگو یا مشکلی رو با ما در میون بذار.</p></div><div class="feedback-mark">Z</div></div><div class="feedback-tabs"><button type="button" class="feedback-tab active" data-feedback-tab="review">♡ ثبت نظر</button><button type="button" class="feedback-tab" data-feedback-tab="issue">⚑ گزارش مشکل</button></div><form class="feedback-form" id="reviewFeedbackForm"><label>امتیاز شما به تجربه زیوا</label><div class="ziva-star-rating" id="zivaStarRating" role="radiogroup" aria-label="امتیاز از یک تا پنج ستاره"><button type="button" class="rating-star" data-rating="1" role="radio" aria-checked="false" aria-label="۱ ستاره">★</button><button type="button" class="rating-star" data-rating="2" role="radio" aria-checked="false" aria-label="۲ ستاره">★</button><button type="button" class="rating-star" data-rating="3" role="radio" aria-checked="false" aria-label="۳ ستاره">★</button><button type="button" class="rating-star" data-rating="4" role="radio" aria-checked="false" aria-label="۴ ستاره">★</button><button type="button" class="rating-star" data-rating="5" role="radio" aria-checked="false" aria-label="۵ ستاره">★</button></div><input type="hidden" id="reviewRating" value=""><label for="reviewMessage">نظر شما</label><textarea id="reviewMessage" rows="3" placeholder="از تجربه‌ات در سایت و فروشگاه برامون بنویس..." required></textarea><button class="feedback-submit" type="submit">ذخیره پیش‌نویس نظر <span>←</span></button></form><form class="feedback-form hidden" id="issueFeedbackForm"><label for="issueType">موضوع مشکل</label><select id="issueType" required><option value="">انتخاب موضوع</option><option>مشکل در سایت یا نمایش صفحات</option><option>مشکل در ثبت سفارش یا سبد خرید</option><option>مشکل در پرداخت</option><option>مشکل در محصول یا اطلاعات آن</option><option>پیشنهاد برای بهبود</option><option>سایر موارد</option></select><label for="issueMessage">توضیح مشکل یا پیشنهاد</label><textarea id="issueMessage" rows="3" placeholder="لطفاً توضیح بده چه مشکلی دیدی یا چه چیزی بهتر می‌تونه بشه..." required></textarea><button class="feedback-submit" type="submit">ذخیره پیش‌نویس گزارش <span>←</span></button></form><p class="feedback-note" id="feedbackNote">این فرم فعلاً نمایشی است؛ برای ارسال واقعی بازخوردها باید به سامانه دریافت پیام‌های زیوا متصل شود.</p><div class="feedback-result" id="feedbackResult" role="status"></div></section>
 </div></div>
 </div>
 <div id="innerView" class="hidden"><h1 class="view-title" id="innerTitle"></h1><p class="view-description" id="innerDesc"></p><section class="panel" id="innerContent"></section></div>
@@ -345,6 +354,17 @@ document.querySelectorAll('[data-feedback-tab]').forEach(tab=>tab.addEventListen
   $('issueFeedbackForm').classList.toggle('hidden',mode!=='issue');
   $('feedbackResult').classList.remove('show');
 }));
+
+function setReviewRating(value){
+  $('reviewRating').value=String(value);
+  document.querySelectorAll('#zivaStarRating .rating-star').forEach(star=>{
+    const active=Number(star.dataset.rating)<=value;
+    star.classList.toggle('selected',active);
+    star.setAttribute('aria-checked',Number(star.dataset.rating)===value?'true':'false');
+  });
+}
+document.querySelectorAll('#zivaStarRating .rating-star').forEach(star=>star.addEventListener('click',()=>setReviewRating(Number(star.dataset.rating))));
+
 function saveFeedbackDraft(event,kind){
   event.preventDefault();
   const values=kind==='review'?{type:'review',rating:$('reviewRating').value,message:$('reviewMessage').value.trim()}:{type:'issue',topic:$('issueType').value,message:$('issueMessage').value.trim()};
@@ -354,6 +374,7 @@ function saveFeedbackDraft(event,kind){
   $('feedbackResult').textContent='پیش‌نویس روی همین دستگاه ذخیره شد؛ هنوز برای تیم زیوا ارسال نشده است.';
   $('feedbackResult').classList.add('show');
   event.target.reset();
+  if(kind==='review'){setReviewRating(0);$('reviewRating').value='';}
 }
 $('reviewFeedbackForm').addEventListener('submit',event=>saveFeedbackDraft(event,'review'));
 $('issueFeedbackForm').addEventListener('submit',event=>saveFeedbackDraft(event,'issue'));
