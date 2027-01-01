@@ -404,6 +404,15 @@ header .nav a:focus-visible{
 .ziva-global-nav{min-height:52px;padding:7px max(22px,calc((100% - 1176px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fffaf3;color:#171717;font-size:11px;font-weight:700}.ziva-global-nav a{padding:9px 13px;border-radius:22px;text-decoration:none;white-space:nowrap;color:inherit}.ziva-global-nav a.active{background:#e8d2b5;color:#063b25}
 @media(max-width:700px){.ziva-header-main{min-height:62px;padding:8px 12px;grid-template-columns:auto 1fr auto;gap:8px}.ziva-wordmark{font-size:31px}.ziva-global-search{height:35px;padding:0 9px}.ziva-global-search input{font-size:9px}.ziva-header-icons{gap:5px}.ziva-head-icon{font-size:19px;padding:3px}.ziva-global-nav{justify-content:flex-start;overflow-x:auto;padding:6px 12px;gap:4px}.ziva-global-nav a{font-size:9px;padding:8px 10px}}
 
+
+/* ZIVA shopping benefits strip replaces repeated category navigation */
+.ziva-benefits-bar{min-height:66px;padding:9px max(22px,calc((100% - 1176px)/2));display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;gap:12px;background:#fffaf3;border-bottom:1px solid #e8dfd3;color:#171717}
+.ziva-benefit{display:flex;align-items:center;justify-content:center;gap:10px;min-width:0}
+.ziva-benefit .benefit-icon{flex:0 0 34px;width:34px;height:34px;display:grid;place-items:center;border:1px solid #dce6d9;border-radius:11px;background:#edf3eb;color:#063b25;font-size:17px;font-weight:800}
+.ziva-benefit>span:last-child{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ziva-benefit b{font-size:10px;color:#171717;white-space:nowrap}.ziva-benefit small{font-size:8px;color:#555;white-space:nowrap}
+@media(max-width:700px){.ziva-benefits-bar{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 6px;padding:10px 12px}.ziva-benefit{justify-content:flex-start;gap:7px}.ziva-benefit .benefit-icon{flex-basis:29px;width:29px;height:29px;border-radius:9px;font-size:14px}.ziva-benefit b{font-size:9px}.ziva-benefit small{font-size:7px}}
+
 </style><style>.brand .logo{width:118px;height:46px;object-fit:contain;border-radius:0;background:transparent;box-shadow:none;display:block}.brand b{letter-spacing:.2px}</style>
 <style>
 /* ZIVA — polished premium navigation */
@@ -1178,7 +1187,7 @@ main,.promo-slider,.promo-slides,.promo-slide,.promo-navigation{
 
 </head>
 <body>
-<header class="ziva-global-header"><div class="ziva-header-main"><div class="ziva-header-icons"><button class="ziva-head-icon" onclick="openAccount()" aria-label="حساب کاربری">♙</button><a class="ziva-head-icon" href="account.html#favorites" aria-label="علاقه‌مندی‌ها">♡</a><button class="ziva-head-icon" onclick="openCart()" aria-label="سبد خرید">🛒 <span class="cart-count" id="count">۰</span></button></div><a class="ziva-wordmark" href="#home">ZIVA</a><label class="ziva-global-search"><input id="search" placeholder="جست‌وجوی محصولات..." aria-label="جست‌وجوی محصولات"><span>⌕</span></label></div><nav class="ziva-global-nav" aria-label="منوی اصلی"><a class="active" href="#home">⌂ خانه</a><a href="food.html">مواد غذایی</a><a href="beauty.html">زیبایی و مراقبت</a><a href="care.html">شوینده و بهداشتی</a><a href="accessories.html">اکسسوری</a><a href="#footer">تماس با ما</a></nav></header>
+<header class="ziva-global-header"><div class="ziva-header-main"><div class="ziva-header-icons"><button class="ziva-head-icon" onclick="openAccount()" aria-label="حساب کاربری">♙</button><a class="ziva-head-icon" href="account.html#favorites" aria-label="علاقه‌مندی‌ها">♡</a><button class="ziva-head-icon" onclick="openCart()" aria-label="سبد خرید">🛒 <span class="cart-count" id="count">۰</span></button></div><a class="ziva-wordmark" href="#home">ZIVA</a><label class="ziva-global-search"><input id="search" placeholder="جست‌وجوی محصولات..." aria-label="جست‌وجوی محصولات"><span>⌕</span></label></div><nav class="ziva-benefits-bar" aria-label="مزیت‌های خرید از زیوا"><div class="ziva-benefit"><span class="benefit-icon">↗</span><span><b>ارسال سریع</b><small>به سراسر کشور</small></span></div><div class="ziva-benefit"><span class="benefit-icon">✓</span><span><b>ضمانت اصالت کالا</b><small>خرید با اطمینان</small></span></div><div class="ziva-benefit"><span class="benefit-icon">♧</span><span><b>پشتیبانی زیوا</b><small>همراه مشتریان</small></span></div><div class="ziva-benefit"><span class="benefit-icon">✦</span><span><b>پیشنهادهای ویژه</b><small>انتخاب‌های جذاب</small></span></div></nav></header>
 <main class="wrap" id="home">
  <section class="promo-slider" id="promoSlider" aria-label="پیشنهادهای تبلیغاتی زیوا">
   <div class="promo-slides">
