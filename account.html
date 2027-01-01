@@ -168,6 +168,18 @@ body{background-image:none!important}
 .coming-soon-line{width:42px;height:2px;border-radius:4px;background:#315c3b}
 @media(max-width:700px){.ziva-coming-soon{min-height:165px;padding:17px}}
 
+
+/* Token card uses the same coming-soon treatment */
+.ziva-stats .token-coming-soon{align-items:center;justify-content:center;text-align:center;gap:7px;background:linear-gradient(125deg,#edf4ed 0%,#dceadd 55%,#cbd ecc 100%);border-color:#cbdccc;box-shadow:0 10px 24px rgba(30,75,47,.09)}
+.ziva-stats .token-coming-soon .token-coming-mark{width:29px;height:29px;border:1px solid rgba(20,58,40,.25);border-radius:9px;display:grid;place-items:center;font:700 18px Georgia,serif;color:#111}
+.ziva-stats .token-coming-copy{display:flex;flex-direction:column;align-items:center;gap:2px;position:relative;z-index:1}
+.ziva-stats .token-coming-copy small,.ziva-stats .token-coming-copy b,.ziva-stats .token-coming-copy em{color:#111!important}
+.ziva-stats .token-coming-copy small{font-size:8px;letter-spacing:1.4px;font-weight:800}
+.ziva-stats .token-coming-copy b{font-size:20px;line-height:1.45}
+.ziva-stats .token-coming-copy em{font-size:8px;font-style:normal}
+.ziva-stats .token-coming-soon .stat-mark{color:rgba(35,76,49,.07)}
+@media(max-width:700px){.ziva-stats .token-coming-soon{gap:5px}.ziva-stats .token-coming-copy b{font-size:17px}.ziva-stats .token-coming-copy em{font-size:7px}}
+
 </style>
 </head>
 <body>
@@ -198,7 +210,7 @@ body{background-image:none!important}
 <div class="stats ziva-stats">
 <div class="stat ziva-stat orders-stat"><div class="stat-icon"><span>▤</span></div><div class="stat-copy"><small>کل سفارش‌ها</small><b>۰</b><em>تعداد خریدهای شما</em></div><span class="stat-mark">01</span></div>
 <div class="stat ziva-stat favorites-stat"><div class="stat-icon"><span>♡</span></div><div class="stat-copy"><small>علاقه‌مندی‌ها</small><b>۰</b><em>محصولات ذخیره‌شده</em></div><span class="stat-mark">02</span></div>
-<div class="stat ziva-stat token-stat"><div class="stat-icon"><span>Z</span></div><div class="stat-copy"><small>ZIVA TOKEN</small><b>۰</b><em>توکن‌های زیوا</em></div><span class="stat-mark">Z</span></div>
+<div class="stat ziva-stat token-stat token-coming-soon"><div class="token-coming-mark">Z</div><div class="token-coming-copy"><small>ZIVA TOKEN</small><b>به‌زودی</b><em>یک قابلیت تازه در راه است</em></div><span class="stat-mark">Z</span></div>
 </div>
 <div class="content-grid"><div>
 <section class="panel"><div class="panel-head"><h2>آخرین سفارش‌ها</h2><button class="subtle-link" data-go="orders">مشاهده همه ←</button></div><div class="empty-orders"><div class="empty-icon">📦</div><b>هنوز سفارشی ثبت نکردی</b><p>وقتی خریدی انجام بدی، وضعیت سفارشت اینجا نمایش داده می‌شه.</p><button class="btn" onclick="location.href='index.html#products'">شروع خرید</button></div></section>
