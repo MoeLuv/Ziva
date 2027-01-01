@@ -156,6 +156,18 @@ body{background-image:none!important}
 .member-card-lines i{display:block;width:17px;height:3px;border-radius:5px;background:#111;opacity:.65}
 @media(max-width:700px){.account-identity-panel{padding:18px 15px}.account-identity-layout{grid-template-columns:1fr;gap:17px}.account-person{padding:2px}.ziva-member-card{min-height:165px;padding:17px 18px}.member-card-brand{font-size:32px}}
 
+
+/* ZIVA coming soon panel */
+.ziva-coming-soon{position:relative;isolation:isolate;overflow:hidden;min-height:190px;padding:22px;border:1px solid #cbdccc;border-radius:20px;background:linear-gradient(125deg,#edf4ed 0%,#dceadd 55%,#cbd ecc 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 12px 24px rgba(30,75,47,.10);color:#111}
+.ziva-coming-soon:before{content:"";position:absolute;z-index:-1;width:210px;height:210px;border:1px solid rgba(30,74,45,.13);border-radius:50%;right:-75px;top:-115px;box-shadow:0 0 0 18px rgba(255,255,255,.12),0 0 0 38px rgba(255,255,255,.08)}
+.ziva-coming-soon:after{content:"";position:absolute;z-index:-1;width:150px;height:150px;border-radius:50%;left:-70px;bottom:-105px;background:rgba(255,255,255,.22)}
+.coming-soon-mark{width:39px;height:39px;border:1px solid rgba(20,58,40,.25);border-radius:12px;display:grid;place-items:center;font:700 23px Georgia,serif;margin-bottom:9px}
+.coming-soon-en{font-size:8px;letter-spacing:1.8px;font-weight:800}
+.ziva-coming-soon strong{font-size:27px;margin-top:7px}
+.ziva-coming-soon p{font-size:10px;margin:4px 0 12px}
+.coming-soon-line{width:42px;height:2px;border-radius:4px;background:#315c3b}
+@media(max-width:700px){.ziva-coming-soon{min-height:165px;padding:17px}}
+
 </style>
 </head>
 <body>
@@ -182,7 +194,7 @@ body{background-image:none!important}
 <div class="topbar"><div class="topbar-heading"><button class="circle-btn mobile-menu" id="menuBtn" aria-label="باز کردن منو">☰</button><div class="topbar-title-wrap"><span class="topbar-eyebrow">ZIVA · CUSTOMER SPACE</span><div class="topbar-title" id="crumbName">نمای کلی</div><span class="topbar-caption">مدیریت حساب و تجربه خرید شما</span></div></div><div class="top-actions"><div class="mini-user"><div class="mini-avatar">♙</div><div class="mini-user-copy"><small>خوش آمدید</small><span class="user-name" id="topName">کاربر زیوا</span></div><span class="mini-user-chevron">⌄</span></div></div></div>
 <div id="overviewView">
 <div class="welcome"><div><h1 id="welcomeName">سلام، خوش اومدی 👋</h1><p>از اینجا می‌تونی حساب و خریدهای خودت رو مدیریت کنی.</p></div><span class="welcome-tag">✦ پنل اختصاصی مشتریان</span></div>
-<section class="panel account-identity-panel"><div class="panel-head"><h2>اطلاعات حساب</h2><button class="subtle-link" data-go="profile">ویرایش</button></div><div class="account-identity-layout"><div class="account-person"><div class="profile-line"><div class="avatar">♙</div><div><b id="cardName"></b><small id="cardPhone"></small><span class="status">حساب فعال</span></div></div><div class="profile-details"><span>نوع حساب</span><b>مشتری زیوا</b></div></div><div class="ziva-member-card"><div class="member-card-top"><span class="member-kicker">ZIVA · DIGITAL MEMBERSHIP</span><span class="member-symbol">Z</span></div><div class="member-card-brand">ZIVA</div><div class="member-card-caption">کارت عضویت اختصاصی زیوا</div><div class="member-card-bottom"><span>MEMBER</span><span class="member-card-lines"><i></i><i></i><i></i></span></div><div class="member-card-glow"></div></div></div></section>
+<section class="panel account-identity-panel"><div class="panel-head"><h2>اطلاعات حساب</h2><button class="subtle-link" data-go="profile">ویرایش</button></div><div class="account-identity-layout"><div class="account-person"><div class="profile-line"><div class="avatar">♙</div><div><b id="cardName"></b><small id="cardPhone"></small><span class="status">حساب فعال</span></div></div><div class="profile-details"><span>نوع حساب</span><b>مشتری زیوا</b></div></div><div class="ziva-coming-soon"><div class="coming-soon-mark">Z</div><span class="coming-soon-en">ZIVA · COMING SOON</span><strong>به‌زودی</strong><p>یک تجربه تازه از زیوا در راه است.</p><span class="coming-soon-line"></span></div></div></section>
 <div class="stats ziva-stats">
 <div class="stat ziva-stat orders-stat"><div class="stat-icon"><span>▤</span></div><div class="stat-copy"><small>کل سفارش‌ها</small><b>۰</b><em>تعداد خریدهای شما</em></div><span class="stat-mark">01</span></div>
 <div class="stat ziva-stat favorites-stat"><div class="stat-icon"><span>♡</span></div><div class="stat-copy"><small>علاقه‌مندی‌ها</small><b>۰</b><em>محصولات ذخیره‌شده</em></div><span class="stat-mark">02</span></div>
