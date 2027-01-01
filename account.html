@@ -114,6 +114,19 @@ body{background-image:none!important}
 .ziva-stats .token-stat .stat-mark{color:rgba(239,220,174,.10)}
 @media(max-width:700px){.ziva-stats{gap:9px}.ziva-stats .ziva-stat{min-height:112px;padding:14px 11px;gap:9px;border-radius:16px}.ziva-stats .stat-icon{flex-basis:40px;width:40px;height:40px;border-radius:13px;font-size:20px}.ziva-stats .stat-copy small{font-size:9px}.ziva-stats .stat-copy b{font-size:23px}.ziva-stats .stat-copy em{font-size:8px}.ziva-stats .stat-mark{font-size:28px;left:8px}}
 
+
+/* Larger account identity card positioned above the overview metrics */
+.account-identity-panel{margin:0 0 18px;padding:25px 27px;border-radius:22px;background:linear-gradient(112deg,#fff 0%,#fbfcf8 65%,#f4f6ef 100%);border-color:#e4e7dc;box-shadow:0 10px 28px rgba(24,53,34,.065)}
+.account-identity-panel .panel-head{margin-bottom:20px}
+.account-identity-panel .panel-head h2{font-size:17px}
+.account-identity-panel .profile-line{gap:17px}
+.account-identity-panel .avatar{width:72px;height:72px;font-size:30px;border-radius:22px;background:linear-gradient(145deg,#e7eee3,#f3f5ed);border:1px solid #dfe8db}
+.account-identity-panel .profile-line b{font-size:16px;color:#183d2a}
+.account-identity-panel .profile-line small{font-size:12px;margin-top:5px}
+.account-identity-panel .status{font-size:11px;padding:6px 11px;margin-top:12px}
+.account-identity-panel .profile-details{margin-top:20px;padding-top:17px;font-size:12px;max-width:320px}
+@media(max-width:700px){.account-identity-panel{padding:19px 16px;margin-bottom:13px;border-radius:18px}.account-identity-panel .avatar{width:59px;height:59px;border-radius:18px}.account-identity-panel .panel-head{margin-bottom:15px}}
+
 </style>
 </head>
 <body>
@@ -140,6 +153,7 @@ body{background-image:none!important}
 <div class="topbar"><div class="topbar-heading"><button class="circle-btn mobile-menu" id="menuBtn" aria-label="باز کردن منو">☰</button><div class="topbar-title-wrap"><span class="topbar-eyebrow">ZIVA · CUSTOMER SPACE</span><div class="topbar-title" id="crumbName">نمای کلی</div><span class="topbar-caption">مدیریت حساب و تجربه خرید شما</span></div></div><div class="top-actions"><div class="mini-user"><div class="mini-avatar">♙</div><div class="mini-user-copy"><small>خوش آمدید</small><span class="user-name" id="topName">کاربر زیوا</span></div><span class="mini-user-chevron">⌄</span></div></div></div>
 <div id="overviewView">
 <div class="welcome"><div><h1 id="welcomeName">سلام، خوش اومدی 👋</h1><p>از اینجا می‌تونی حساب و خریدهای خودت رو مدیریت کنی.</p></div><span class="welcome-tag">✦ پنل اختصاصی مشتریان</span></div>
+<section class="panel account-identity-panel"><div class="panel-head"><h2>اطلاعات حساب</h2><button class="subtle-link" data-go="profile">ویرایش</button></div><div class="profile-line"><div class="avatar">♙</div><div><b id="cardName"></b><small id="cardPhone"></small><span class="status">حساب فعال</span></div></div><div class="profile-details"><span>نوع حساب</span><b>مشتری زیوا</b></div></section>
 <div class="stats ziva-stats">
 <div class="stat ziva-stat orders-stat"><div class="stat-icon"><span>▤</span></div><div class="stat-copy"><small>کل سفارش‌ها</small><b>۰</b><em>تعداد خریدهای شما</em></div><span class="stat-mark">01</span></div>
 <div class="stat ziva-stat favorites-stat"><div class="stat-icon"><span>♡</span></div><div class="stat-copy"><small>علاقه‌مندی‌ها</small><b>۰</b><em>محصولات ذخیره‌شده</em></div><span class="stat-mark">02</span></div>
@@ -149,7 +163,7 @@ body{background-image:none!important}
 <section class="panel"><div class="panel-head"><h2>آخرین سفارش‌ها</h2><button class="subtle-link" data-go="orders">مشاهده همه ←</button></div><div class="empty-orders"><div class="empty-icon">📦</div><b>هنوز سفارشی ثبت نکردی</b><p>وقتی خریدی انجام بدی، وضعیت سفارشت اینجا نمایش داده می‌شه.</p><button class="btn" onclick="location.href='index.html#products'">شروع خرید</button></div></section>
 <section class="panel"><div class="panel-head"><h2>دسترسی سریع</h2></div><div class="shortcuts"><button class="shortcut" data-go="orders"><span>🛍️</span><div><b>پیگیری سفارش</b><small>وضعیت خریدها</small></div></button><button class="shortcut" data-go="favorites"><span>♡</span><div><b>علاقه‌مندی‌ها</b><small>لیست ذخیره‌شده</small></div></button><button class="shortcut" data-go="addresses"><span>📍</span><div><b>آدرس‌های من</b><small>مدیریت نشانی</small></div></button><button class="shortcut" data-go="profile"><span>👤</span><div><b>ویرایش حساب</b><small>اطلاعات شخصی</small></div></button></div></section>
 </div><div>
-<section class="panel"><div class="panel-head"><h2>اطلاعات حساب</h2><button class="subtle-link" data-go="profile">ویرایش</button></div><div class="profile-line"><div class="avatar">♙</div><div><b id="cardName"></b><small id="cardPhone"></small><span class="status">حساب فعال</span></div></div><div class="profile-details"><span>نوع حساب</span><b>مشتری زیوا</b></div></section>
+
 <div class="promo"><b>خرید بعدی نزدیکه! 💚</b><p>محصولات مورد علاقه‌ات رو در فروشگاه شوکو لایف پیدا کن.</p><button onclick="location.href='index.html#products'">مشاهده فروشگاه</button></div>
 </div></div>
 </div>
