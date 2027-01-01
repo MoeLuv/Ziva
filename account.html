@@ -247,6 +247,29 @@ body{background-image:none!important}
 .promo-mini-icon{flex:0 0 22px;width:22px;height:22px;display:grid;place-items:center;border:1px solid rgba(231,211,166,.27);border-radius:7px;color:#e5d1a2;font-size:11px}
 @media(max-width:700px){.ziva-shopping-promo{padding:17px 15px 14px}.ziva-shopping-promo .promo-main{padding:14px 0}.ziva-shopping-promo .promo-main b{font-size:15px}.promo-emblem{flex-basis:54px;width:54px;height:54px;font-size:34px;border-radius:17px}.promo-bottom{gap:4px}.promo-bottom>div{font-size:7px;gap:4px}.promo-mini-icon{flex-basis:19px;width:19px;height:19px}}
 
+
+/* ZIVA customer feedback and issue report forms */
+.ziva-feedback-panel{padding:21px;border:1px solid #e1e9e0;border-radius:20px;background:linear-gradient(145deg,#fff 0%,#f7faf6 100%);box-shadow:0 12px 28px rgba(24,53,34,.06);color:#111}
+.feedback-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px}
+.feedback-eyebrow{font-size:8px;letter-spacing:1.6px;font-weight:800;color:#315c3b}
+.feedback-heading h2{margin:5px 0;font-size:16px;color:#111}
+.feedback-heading p{margin:0;color:#111;font-size:10px;line-height:1.9}
+.feedback-mark{flex:0 0 49px;width:49px;height:49px;display:grid;place-items:center;border:1px solid #cbdccc;border-radius:16px;background:#eaf2e9;font:700 29px Georgia,serif;color:#111}
+.feedback-tabs{display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:5px;border:1px solid #e1e9e0;border-radius:13px;background:#f4f8f3;margin-bottom:15px}
+.feedback-tab{border:0;border-radius:9px;padding:10px 7px;background:transparent;color:#111;font:700 10px Vazirmatn,sans-serif}
+.feedback-tab.active{background:#173e2b;color:#fff;box-shadow:0 4px 10px rgba(23,62,43,.13)}
+.feedback-form{display:grid;gap:8px}
+.feedback-form label{font-size:10px;font-weight:700;color:#111;margin-top:3px}
+.feedback-form select,.feedback-form textarea{width:100%;border:1px solid #dfe7dd;border-radius:11px;background:#fff;padding:10px 11px;color:#111;font:10px Vazirmatn,sans-serif;outline:none}
+.feedback-form select:focus,.feedback-form textarea:focus{border-color:#9bb99c;box-shadow:0 0 0 3px rgba(49,92,59,.08)}
+.feedback-form textarea{resize:vertical;min-height:84px;line-height:2}
+.feedback-submit{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:6px;border:0;border-radius:11px;padding:11px 14px;background:linear-gradient(120deg,#153b29,#315c3b);color:#fff;font:700 10px Vazirmatn,sans-serif}
+.feedback-submit span{font-size:15px}
+.feedback-note{margin:12px 0 0;padding:9px 10px;border-radius:9px;background:#f2f5ef;color:#111;font-size:9px;line-height:1.9}
+.feedback-result{display:none;margin-top:9px;padding:9px;border-radius:9px;background:#edf4ed;color:#111;font-size:10px;line-height:1.8}
+.feedback-result.show{display:block}
+@media(max-width:700px){.ziva-feedback-panel{padding:16px;border-radius:17px}.feedback-heading h2{font-size:15px}.feedback-mark{flex-basis:42px;width:42px;height:42px;font-size:25px}}
+
 </style>
 </head>
 <body>
@@ -284,7 +307,7 @@ body{background-image:none!important}
 <section class="panel"><div class="panel-head"><h2>دسترسی سریع</h2></div><div class="shortcuts"><button class="shortcut" data-go="orders"><span>🛍️</span><div><b>پیگیری سفارش</b><small>وضعیت خریدها</small></div></button><button class="shortcut" data-go="favorites"><span>♡</span><div><b>علاقه‌مندی‌ها</b><small>لیست ذخیره‌شده</small></div></button><button class="shortcut" data-go="addresses"><span>📍</span><div><b>آدرس‌های من</b><small>مدیریت نشانی</small></div></button><button class="shortcut" data-go="profile"><span>👤</span><div><b>ویرایش حساب</b><small>اطلاعات شخصی</small></div></button></div></section>
 </div><div>
 
-<div class="promo ziva-shopping-promo"><div class="promo-topline"><span>THE ZIVA EXPERIENCE</span><span class="promo-spark">✦</span></div><div class="promo-main"><div><b>خرید بعدی نزدیکه!</b><p>یه انتخاب تازه، یه حس خوب؛ محصولات مورد علاقه‌ات رو در دنیای زیوا کشف کن.</p><button onclick="location.href='index.html#products'">مشاهده فروشگاه <span>←</span></button></div><div class="promo-emblem">Z</div></div><div class="promo-bottom"><div><span class="promo-mini-icon">✧</span><span>انتخاب‌های تازه</span></div><div><span class="promo-mini-icon">♡</span><span>موردعلاقه‌های تو</span></div><div><span class="promo-mini-icon">Z</span><span>تجربه زیوا</span></div></div></div>
+<section class="ziva-feedback-panel"><div class="feedback-heading"><div><span class="feedback-eyebrow">WE VALUE YOUR VOICE</span><h2>صدای شما، زیوای بهتر</h2><p>نظرت رو درباره فروشگاه بگو یا مشکلی رو با ما در میون بذار.</p></div><div class="feedback-mark">Z</div></div><div class="feedback-tabs"><button type="button" class="feedback-tab active" data-feedback-tab="review">♡ ثبت نظر</button><button type="button" class="feedback-tab" data-feedback-tab="issue">⚑ گزارش مشکل</button></div><form class="feedback-form" id="reviewFeedbackForm"><label for="reviewRating">امتیاز شما به تجربه زیوا</label><select id="reviewRating" required><option value="">انتخاب امتیاز</option><option value="5">۵ ستاره · عالی</option><option value="4">۴ ستاره · خیلی خوب</option><option value="3">۳ ستاره · متوسط</option><option value="2">۲ ستاره · ضعیف</option><option value="1">۱ ستاره · نیازمند بهبود</option></select><label for="reviewMessage">نظر شما</label><textarea id="reviewMessage" rows="3" placeholder="از تجربه‌ات در سایت و فروشگاه برامون بنویس..." required></textarea><button class="feedback-submit" type="submit">ذخیره پیش‌نویس نظر <span>←</span></button></form><form class="feedback-form hidden" id="issueFeedbackForm"><label for="issueType">موضوع مشکل</label><select id="issueType" required><option value="">انتخاب موضوع</option><option>مشکل در سایت یا نمایش صفحات</option><option>مشکل در ثبت سفارش یا سبد خرید</option><option>مشکل در پرداخت</option><option>مشکل در محصول یا اطلاعات آن</option><option>پیشنهاد برای بهبود</option><option>سایر موارد</option></select><label for="issueMessage">توضیح مشکل یا پیشنهاد</label><textarea id="issueMessage" rows="3" placeholder="لطفاً توضیح بده چه مشکلی دیدی یا چه چیزی بهتر می‌تونه بشه..." required></textarea><button class="feedback-submit" type="submit">ذخیره پیش‌نویس گزارش <span>←</span></button></form><p class="feedback-note" id="feedbackNote">این فرم فعلاً نمایشی است؛ برای ارسال واقعی بازخوردها باید به سامانه دریافت پیام‌های زیوا متصل شود.</p><div class="feedback-result" id="feedbackResult" role="status"></div></section>
 </div></div>
 </div>
 <div id="innerView" class="hidden"><h1 class="view-title" id="innerTitle"></h1><p class="view-description" id="innerDesc"></p><section class="panel" id="innerContent"></section></div>
@@ -314,4 +337,25 @@ document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',(
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.go)));
 $('menuBtn').onclick=()=>$('sidebar').classList.toggle('open');
 render();
+
+document.querySelectorAll('[data-feedback-tab]').forEach(tab=>tab.addEventListener('click',()=>{
+  const mode=tab.dataset.feedbackTab;
+  document.querySelectorAll('[data-feedback-tab]').forEach(item=>item.classList.toggle('active',item===tab));
+  $('reviewFeedbackForm').classList.toggle('hidden',mode!=='review');
+  $('issueFeedbackForm').classList.toggle('hidden',mode!=='issue');
+  $('feedbackResult').classList.remove('show');
+}));
+function saveFeedbackDraft(event,kind){
+  event.preventDefault();
+  const values=kind==='review'?{type:'review',rating:$('reviewRating').value,message:$('reviewMessage').value.trim()}:{type:'issue',topic:$('issueType').value,message:$('issueMessage').value.trim()};
+  const drafts=JSON.parse(localStorage.getItem('zivaFeedbackDrafts')||'[]');
+  drafts.push({...values,savedAt:new Date().toISOString()});
+  localStorage.setItem('zivaFeedbackDrafts',JSON.stringify(drafts));
+  $('feedbackResult').textContent='پیش‌نویس روی همین دستگاه ذخیره شد؛ هنوز برای تیم زیوا ارسال نشده است.';
+  $('feedbackResult').classList.add('show');
+  event.target.reset();
+}
+$('reviewFeedbackForm').addEventListener('submit',event=>saveFeedbackDraft(event,'review'));
+$('issueFeedbackForm').addEventListener('submit',event=>saveFeedbackDraft(event,'issue'));
+
 </script></body></html>
