@@ -228,6 +228,25 @@ body{background-image:none!important}
 .orders-shop-btn span{font-size:15px}
 @media(max-width:700px){.latest-orders-panel{padding:16px;border-radius:18px}.latest-orders-heading{align-items:flex-start;flex-direction:column;margin-bottom:14px}.orders-empty-premium{grid-template-columns:1fr;gap:3px;padding:15px;min-height:0;text-align:center}.orders-empty-art{min-height:130px}.orders-art-ring{width:108px;height:108px}.orders-box-icon{width:66px;height:66px;border-radius:20px;font-size:34px}.orders-empty-copy p{margin-inline:auto}.orders-shop-btn{margin-top:13px}}
 
+
+/* Expanded ZIVA shopping discovery card */
+.ziva-shopping-promo{padding:21px 21px 16px;border:1px solid rgba(220,235,219,.25);border-radius:20px;background:radial-gradient(circle at 12% 18%,rgba(224,205,158,.13),transparent 25%),linear-gradient(135deg,#123522 0%,#1d4b31 58%,#2d6040 100%);box-shadow:0 13px 28px rgba(20,58,40,.16);color:#111}
+.ziva-shopping-promo:after{content:"";position:absolute;left:-42px;top:-62px;width:180px;height:180px;border:1px solid rgba(236,220,181,.13);border-radius:50%;box-shadow:0 0 0 17px rgba(236,220,181,.045),0 0 0 36px rgba(236,220,181,.035)}
+.promo-topline{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;padding-bottom:13px;border-bottom:1px solid rgba(239,231,211,.16);color:#fff;font-size:8px;letter-spacing:1.8px;font-weight:800}
+.promo-spark{font-size:17px;color:#e3d0a4}
+.promo-main{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:17px 0 18px}
+.promo-main>div:first-child{min-width:0}
+.ziva-shopping-promo .promo-main b{display:block;color:#fff;font-size:17px}
+.ziva-shopping-promo .promo-main p{max-width:250px;margin:7px 0 13px;color:#e4eee5;font-size:10px;line-height:2.1}
+.ziva-shopping-promo .promo-main button{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid rgba(255,255,255,.55);border-radius:11px;background:#fff;color:#111;font-size:10px;font-weight:800;transition:.2s}
+.ziva-shopping-promo .promo-main button:hover{background:#edf4ed;transform:translateY(-2px)}
+.ziva-shopping-promo .promo-main button span{font-size:15px}
+.promo-emblem{flex:0 0 70px;width:70px;height:70px;display:grid;place-items:center;border:1px solid rgba(230,211,166,.38);border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.035));font:700 43px Georgia,serif;letter-spacing:-3px;color:#e8d5a8;box-shadow:inset 0 0 22px rgba(255,255,255,.04);transform:rotate(7deg)}
+.promo-bottom{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding-top:13px;border-top:1px solid rgba(239,231,211,.18)}
+.promo-bottom>div{display:flex;align-items:center;gap:6px;min-width:0;color:#fff;font-size:8px;white-space:nowrap}
+.promo-mini-icon{flex:0 0 22px;width:22px;height:22px;display:grid;place-items:center;border:1px solid rgba(231,211,166,.27);border-radius:7px;color:#e5d1a2;font-size:11px}
+@media(max-width:700px){.ziva-shopping-promo{padding:17px 15px 14px}.ziva-shopping-promo .promo-main{padding:14px 0}.ziva-shopping-promo .promo-main b{font-size:15px}.promo-emblem{flex-basis:54px;width:54px;height:54px;font-size:34px;border-radius:17px}.promo-bottom{gap:4px}.promo-bottom>div{font-size:7px;gap:4px}.promo-mini-icon{flex-basis:19px;width:19px;height:19px}}
+
 </style>
 </head>
 <body>
@@ -265,7 +284,7 @@ body{background-image:none!important}
 <section class="panel"><div class="panel-head"><h2>دسترسی سریع</h2></div><div class="shortcuts"><button class="shortcut" data-go="orders"><span>🛍️</span><div><b>پیگیری سفارش</b><small>وضعیت خریدها</small></div></button><button class="shortcut" data-go="favorites"><span>♡</span><div><b>علاقه‌مندی‌ها</b><small>لیست ذخیره‌شده</small></div></button><button class="shortcut" data-go="addresses"><span>📍</span><div><b>آدرس‌های من</b><small>مدیریت نشانی</small></div></button><button class="shortcut" data-go="profile"><span>👤</span><div><b>ویرایش حساب</b><small>اطلاعات شخصی</small></div></button></div></section>
 </div><div>
 
-<div class="promo"><b>خرید بعدی نزدیکه! 💚</b><p>محصولات مورد علاقه‌ات رو در فروشگاه شوکو لایف پیدا کن.</p><button onclick="location.href='index.html#products'">مشاهده فروشگاه</button></div>
+<div class="promo ziva-shopping-promo"><div class="promo-topline"><span>THE ZIVA EXPERIENCE</span><span class="promo-spark">✦</span></div><div class="promo-main"><div><b>خرید بعدی نزدیکه!</b><p>یه انتخاب تازه، یه حس خوب؛ محصولات مورد علاقه‌ات رو در دنیای زیوا کشف کن.</p><button onclick="location.href='index.html#products'">مشاهده فروشگاه <span>←</span></button></div><div class="promo-emblem">Z</div></div><div class="promo-bottom"><div><span class="promo-mini-icon">✧</span><span>انتخاب‌های تازه</span></div><div><span class="promo-mini-icon">♡</span><span>موردعلاقه‌های تو</span></div><div><span class="promo-mini-icon">Z</span><span>تجربه زیوا</span></div></div></div>
 </div></div>
 </div>
 <div id="innerView" class="hidden"><h1 class="view-title" id="innerTitle"></h1><p class="view-description" id="innerDesc"></p><section class="panel" id="innerContent"></section></div>
